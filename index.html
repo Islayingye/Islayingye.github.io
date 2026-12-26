@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ying Ye · PhD Candidate, University of Melbourne</title>
+<meta name="description" content="Ying Ye is a PhD candidate at the Centre for Wellbeing Science, University of Melbourne, studying basic psychological needs, life crafting and life events.">
+
+<style>
+body{margin:0}
+@keyframes letterUp{from{transform:translateY(110%);opacity:0}to{transform:none;opacity:1}}
+@keyframes introLift{0%,62%{transform:none}100%{transform:translateY(-100%)}}
+@keyframes subIn{0%,30%{opacity:0;transform:translateY(10px)}55%,100%{opacity:1;transform:none}}
+.intro{animation:introLift 2.2s cubic-bezier(.76,0,.24,1) both}
+.intro.fun{animation-name:introLift2;animation-duration:4.4s}
+@keyframes introLift2{0%,82%{transform:none}100%{transform:translateY(-100%)}}
+.intro.chibi{animation-name:introLift2;animation-duration:3.3s}
+.chibiwrap{width:min(24vh,190px);height:min(24vh,190px);margin:0 0 2vh;animation:chibiPop .7s .85s cubic-bezier(.34,1.56,.64,1) both}
+.chibisvg{display:block;width:100%;height:100%;filter:drop-shadow(0 10px 22px rgba(58,42,44,.16));animation:chibiSway 1.8s 1.6s ease-in-out infinite;transform-origin:50% 90%}
+.chibisvg .ceyes{transform-origin:150px 158px;animation:chibiBlink 2.6s 1.7s infinite}
+@keyframes chibiPop{0%{opacity:0;transform:scale(.2) translateY(30px)}100%{opacity:1;transform:none}}
+@keyframes chibiSway{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@keyframes chibiBlink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.walker{position:absolute;left:0;right:0;bottom:calc(100% - .2em);height:.62em;pointer-events:none}
+.walkfig{position:absolute;bottom:0;height:100%;width:auto;overflow:visible;animation:walkAlong 1.7s 1.2s cubic-bezier(.4,0,.4,1) both, wBob .28s 1.2s 6 ease-in-out}
+.walkfig .wleg1{transform-origin:27px 78px;animation:legSwing .28s 1.2s 6 ease-in-out alternate}
+.walkfig .wleg2{transform-origin:33px 78px;animation:legSwing .28s 1.2s 6 ease-in-out alternate-reverse}
+.walkfig .warm{transform-origin:38.5px 33px;animation:armUp .35s 2.9s ease-out forwards, armWave .4s 3.25s ease-in-out infinite alternate}
+@keyframes walkAlong{0%{left:2%;opacity:0}12%{opacity:1}100%{left:83%;opacity:1}}
+@keyframes wBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3%)}}
+@keyframes armUp{to{transform:rotate(-150deg)}}
+@keyframes armWave{from{transform:rotate(-150deg)}to{transform:rotate(-120deg)}}
+.introme{position:absolute;right:clamp(16px,9vw,180px);bottom:0;height:min(44vh,460px);animation:walkIn 1.2s .25s cubic-bezier(.3,.1,.3,1) both}
+.introme .mesvg{display:block;height:100%;width:auto;overflow:visible;animation:meStep .3s .25s 4 ease-in-out, meHop .55s 1.5s cubic-bezier(.3,0,.3,1), meBob 1.4s 2.1s ease-in-out infinite}
+.mesvg .legL{transform-origin:100px 252px;animation:legSwing .3s .25s 4 ease-in-out alternate}
+.mesvg .legR{transform-origin:120px 252px;animation:legSwing .3s .25s 4 ease-in-out alternate-reverse}
+@keyframes walkIn{from{transform:translateX(70vw)}to{transform:none}}
+@keyframes meStep{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes meHop{0%,100%{transform:translateY(0)}40%{transform:translateY(-26px) rotate(-3deg)}70%{transform:translateY(0)}85%{transform:translateY(-6px)}}
+@keyframes legSwing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.introbubble.b1{animation:bubbleIn .4s 1.55s cubic-bezier(.22,.61,.36,1) both, bubbleOut .3s 2.55s ease both}
+.introbubble.b2{animation:bubbleIn .4s 2.7s cubic-bezier(.22,.61,.36,1) both}
+@keyframes bubbleOut{to{opacity:0;transform:scale(.7)}}
+.mesvg .wave{transform:rotate(-30deg);animation:meWave .45s 1.5s ease-in-out infinite alternate}
+.mesvg .blink{animation:meBlink 3.2s 1.8s infinite}
+@keyframes meWave{from{transform:rotate(-10deg)}to{transform:rotate(18deg)}}
+@keyframes meBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes meBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.introme img{display:block;height:100%;width:auto;filter:drop-shadow(0 12px 24px rgba(58,42,44,.18))}
+.introbubble{position:absolute;top:2%;right:92%;padding:12px 20px;border-radius:22px 22px 4px 22px;background:#FFFFFF;font-size:clamp(15px,1.5vw,21px);font-weight:500;letter-spacing:.3px;white-space:nowrap;box-shadow:0 8px 24px rgba(58,42,44,.14);transform-origin:100% 100%}
+@keyframes popUp{0%{transform:translateY(105%)}62%{transform:translateY(-5%)}82%{transform:translateY(2%)}100%{transform:translateY(0)}}
+@keyframes bubbleIn{0%{opacity:0;transform:scale(.5) translateY(12px)}100%{opacity:1;transform:none}}
+@media (max-width:760px){.introme{right:4vw;height:34vh}.introbubble{right:60%;top:-14%}}
+
+.il{display:inline-block;background:linear-gradient(115deg,var(--a) 0%,#E9B8B4 45%,var(--a) 90%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:letterUp .8s cubic-bezier(.22,.61,.36,1) both}
+.introsub{animation:subIn 2.9s ease both}
+@keyframes introOut{0%,72%{opacity:1}100%{opacity:0}}
+@keyframes introZoom{0%{opacity:0;transform:scale(0.8)}10%,100%{opacity:1;transform:scale(1)}}
+@keyframes sheen{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes riseIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.rv{animation:riseIn linear both;animation-timeline:view();animation-range:entry 0% cover 25%}}
+.hero{display:grid;grid-template-columns:minmax(0,60fr) minmax(0,40fr);min-height:max(760px,100vh)}
+.journey{display:grid;grid-template-columns:minmax(0,66fr) minmax(0,34fr)}
+.journey>div:first-child{position:relative;z-index:1}
+@media (min-width:761px){.j-photo{margin-left:-11vw}}
+@media (max-width: 760px){.hero,.journey{grid-template-columns:1fr}.hero-photo{padding:0 20px 30px !important}.hero-photo img{min-height:0 !important;aspect-ratio:4/5}.j-photo{min-height:360px}}
+.jscroll{scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.18) transparent}.jscroll::-webkit-scrollbar{width:6px}.jscroll::-webkit-scrollbar-thumb{background:rgba(0,0,0,.18);border-radius:3px}
+.grade, .hero-photo img{filter:saturate(.82) contrast(.96) brightness(1.03) sepia(.07)}
+.masonry{column-count:3;column-gap:14px}.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(130px,15vw,200px);grid-auto-flow:dense;gap:12px}.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+@media (max-width: 760px){.masonry{column-count:2}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tag{transition:all .3s ease}.tag:hover{transform:translateY(-2px)}
+.navl{transition:all .3s ease}.navl:hover{transform:translateY(-2px)}
+.chk{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:600;font-style:normal;letter-spacing:0;color:#5A2A08;background:#FCE3C6;border:1px dashed #C9822F;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.ph{transition:transform .7s cubic-bezier(.22,.61,.36,1),box-shadow .7s cubic-bezier(.22,.61,.36,1)}
+.collage .ph:hover{transform:translateY(-10px) rotate(0deg) scale(1.03) !important;z-index:9 !important;box-shadow:0 28px 60px rgba(60,30,30,.22) !important}
+.aboutgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.lifegrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pub{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 24px}
+.pgroup>*{min-width:0}.pgroup{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px 48px}
+.cloud{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:14px 30px;padding:10px 0 20px;line-height:1.15;letter-spacing:-0.01em}
+.cw{transition:transform .3s ease,opacity .3s ease;cursor:default}.cloud:hover .cw{opacity:.45}.cloud .cw:hover{opacity:1;transform:translateY(-2px)}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.kb{transform-origin:50% 72%;animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes scape{from{background-position:0% 40%}to{background-position:100% 40%}}
+.namesky{background-image:url(assets/name-skyline2.jpg);background-size:135% auto;background-position:0% 92%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:saturate(.85) sepia(.06);animation:skyd 36s ease-in-out infinite alternate}
+@keyframes skyd{from{background-position:0% 92%}to{background-position:100% 92%}}
+.namedress{background-image:linear-gradient(115deg,#C96F89 0%,#E89AB0 42%,#D9889C 62%,#C96F89 100%);background-size:220% 100%;background-position:0% 50%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:sheen 9s ease-in-out infinite alternate}
+.namerose{background-image:url(assets/name-softrose2.jpg);background-size:auto 130%;background-position:0% 40%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:scape 32s ease-in-out infinite alternate}
+.namecloud{background-image:url(assets/name-pinkcloud2.jpg);background-size:150% auto;background-position:0% 50%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:skyd 36s ease-in-out infinite alternate}
+.namegrad{background-image:linear-gradient(115deg,var(--a) 0%,#E9B8B4 45%,var(--a) 90%);background-size:220% 100%;background-position:0% 50%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:sheen 9s ease-in-out infinite alternate}
+@keyframes sheen{from{background-position:0% 50%}to{background-position:100% 50%}}
+.cats{position:absolute;right:calc(100% + 26px);bottom:-74px;z-index:3;display:flex;align-items:flex-end;gap:4px;pointer-events:none}
+.cats::after{content:"";position:absolute;left:8%;right:8%;bottom:-6px;height:12px;border-radius:50%;background:radial-gradient(closest-side,rgba(58,42,44,.16),rgba(58,42,44,0));z-index:-1}
+.cats img{display:block;height:auto;filter:drop-shadow(0 3px 5px rgba(58,42,44,.12))}
+.cat1{width:clamp(76px,7.4vw,120px);transform-origin:50% 100%;animation:catA 6s ease-in-out infinite}
+.cat2{width:clamp(96px,9.4vw,152px);transform-origin:50% 100%;animation:catB 7s ease-in-out infinite}
+@keyframes catA{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes catB{0%,100%{transform:rotate(0deg)}50%{transform:rotate(1.5deg)}}
+.catname{position:absolute;bottom:100%;font-size:12px;letter-spacing:1px;white-space:nowrap}
+@media (max-width:760px){.cats{position:relative;left:auto;right:auto;bottom:auto;justify-content:center;width:100%;margin-bottom:8px;order:-1}.cats::after{display:none}}
+.sticker{position:absolute;right:clamp(16px,7vw,120px);bottom:64px;z-index:2;width:clamp(150px,17vw,250px);transform:rotate(4deg);transform-origin:50% 100%;animation:bob 4.5s ease-in-out infinite;filter:drop-shadow(0 10px 18px rgba(58,42,44,.18))}
+.sticker img{display:block;width:100%;height:auto}
+.sticker:hover{animation:wiggle .6s ease-in-out}
+.bubble{position:absolute;top:-58px;left:-74px;padding:10px 16px;border-radius:20px 20px 4px 20px;font-size:15px;letter-spacing:.5px;white-space:nowrap;box-shadow:0 4px 14px rgba(58,42,44,.12)}
+@keyframes bob{0%,100%{transform:rotate(4deg) translateY(0)}50%{transform:rotate(2deg) translateY(-8px)}}
+@keyframes wiggle{0%,100%{transform:rotate(4deg)}25%{transform:rotate(-4deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-2deg)}}
+@media (max-width:760px){.sticker{position:relative;right:auto;bottom:auto;margin:40px auto 0;width:150px}.bubble{left:-40px;top:-50px}}
+.namescape{background-image:url(assets/autumn-name.jpg);background-size:auto 118%;background-position:0% 40%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:saturate(.85) sepia(.06);animation:scape 32s ease-in-out infinite alternate}
+.heroimg{transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}.heroimg:hover{transform:scale(1.015)}
+@media (max-width: 760px){.scenebg{width:100% !important;object-position:62% 60% !important}.herofg{width:100% !important;opacity:.35}.abouttext{max-width:none !important}.aboutfg{width:100% !important;opacity:.3}.aboutcard{max-width:none !important;padding:26px 22px 8px !important}.aboutgrid,.lifegrid,.themes,.pgroup{grid-template-columns:1fr}.pub{grid-template-columns:1fr}}
+@media (max-width: 760px){
+.herosub span{white-space:normal !important}
+.herosub{letter-spacing:1px !important;font-size:14px !important;line-height:1.6 !important}
+.herotext{justify-content:flex-end !important;min-height:100svh;box-sizing:border-box;padding:96px 22px 44px !important}
+.heroveil{background:linear-gradient(to bottom,rgba(255, 255, 255,0) 0%,rgba(255, 255, 255,0.05) 38%,rgba(255, 255, 255,0.78) 62%,rgba(255, 255, 255,0.96) 100%) !important}
+.heroicons{margin-top:18px !important}
+.jscroll{max-height:min(500px, 62svh) !important;overflow-y:auto !important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-right:8px !important;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 calc(100% - 44px),rgba(0,0,0,0.25) 100%) !important;mask-image:linear-gradient(to bottom,#000 0%,#000 calc(100% - 44px),rgba(0,0,0,0.25) 100%) !important}
+.jfade{display:none !important}
+.jhint{margin-top:14px !important}
+.jpad{padding-bottom:18px !important}
+.jline{padding-bottom:24px !important}
+.jline>div:last-child{margin-bottom:0 !important}
+.j-photo{min-height:0 !important;aspect-ratio:4/5;margin:0;border-radius:0;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 22%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 22%,#000 80%,transparent 100%)}
+.j-photo video{transform:none !important;object-position:50% 30% !important}
+.heroimg:not(.grade):not(.herofg){object-position:91% 30% !important}
+.contactemail{font-size:1.1em !important;letter-spacing:0.2px !important}
+.sticker{margin-top:70px !important}
+.bubble{left:auto !important;right:-14px !important;top:-54px !important}
+.cspacer{height:28px !important}
+.topnav{gap:4px 2px !important;padding:10px 8px 9px !important;font-size:13px !important;letter-spacing:0.6px !important}
+.topnav a{padding:5px 9px !important}
+.herotext{padding-top:70px !important}
+#about,#research,#projects,#publications,#service,#life{padding-top:64px !important;padding-bottom:56px !important}
+#about{min-height:0 !important}
+#about>img[aria-hidden],#about>div[aria-hidden]{display:none !important}
+#about .aboutfg{position:relative !important;top:auto !important;right:auto !important;order:-1;width:calc(100% + 2 * clamp(20px, 5vw, 60px)) !important;max-width:none;height:auto !important;aspect-ratio:4/5;margin:-64px calc(-1 * clamp(20px, 5vw, 60px)) 28px;object-position:40% 45% !important;filter:saturate(0.95) !important;opacity:1 !important;-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 100%) !important;mask-image:linear-gradient(to bottom,#000 72%,transparent 100%) !important}
+section h2,footer h2{font-size:2.3em !important;margin-bottom:22px !important}
+.cloud{gap:10px 18px !important;padding:6px 0 0 !important;align-items:center !important;line-height:1.2 !important}
+.cloud .cw{white-space:nowrap;position:relative}
+.cloud .cw:nth-child(1){font-size:1.58em !important;order:3}
+.cloud .cw:nth-child(2){font-size:1.08em !important;order:9;top:2px}
+.cloud .cw:nth-child(3){font-size:1.08em !important;order:5}
+.cloud .cw:nth-child(4){font-size:0.95em !important;order:7;top:-2px}
+.cloud .cw:nth-child(5){font-size:1.5em !important;order:1;top:3px}
+.cloud .cw:nth-child(6){font-size:1.5em !important;order:4;top:-3px}
+.cloud .cw:nth-child(7){font-size:1.14em !important;order:2;top:-4px}
+.cloud .cw:nth-child(8){font-size:1.08em !important;order:10;top:-2px}
+.cloud .cw:nth-child(9){font-size:0.95em !important;order:6;top:4px}
+.cloud .cw:nth-child(10){font-size:0.95em !important;order:8;top:3px}
+.cloud .cw:nth-child(11){font-size:0.95em !important;order:11}
+.cloud .cw:nth-child(12){font-size:0.95em !important;order:12}
+.cloud .cw:nth-child(13){font-size:1.08em !important;order:13}
+.cloud .cw:nth-child(14){font-size:0.95em !important;order:14}
+.cloud .cw:nth-child(15){font-size:0.95em !important;order:15}
+.cloud .cw:nth-child(16){font-size:1.08em !important;order:16}
+#research{padding-bottom:30px !important}
+.jpad{padding-top:64px !important}
+#contact>.rv{padding-top:72px !important}
+#life .lifetext{margin-bottom:28px !important}
+.collage{--r:calc((100vw - 2 * clamp(20px, 5vw, 60px) - 16px) * 4 / 9);aspect-ratio:auto !important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:var(--r);gap:8px}
+.collage .ph{position:relative !important;left:auto !important;top:auto !important;width:100% !important;height:100% !important;aspect-ratio:auto !important;transform:none !important;border-width:4px !important;box-shadow:0 6px 16px rgba(60,30,30,0.12) !important;box-sizing:border-box;object-fit:cover;min-height:0}
+.collage figure.ph{padding:4px 4px 0 !important;display:flex;flex-direction:column}
+.collage figure.ph img{flex:1 1 auto;min-height:0;height:auto !important;aspect-ratio:auto !important}
+.collage figure.ph figcaption{padding:3px 2px 5px !important}
+.collage>.ph:nth-child(1){grid-column:1/3;grid-row:1/3}
+.collage>.ph:nth-child(2){grid-column:3;grid-row:1}
+.collage>.ph:nth-child(3){grid-column:3;grid-row:2}
+.collage>.ph:nth-child(4){grid-column:1/3;grid-row:3;object-position:50% 71% !important}
+.collage>.ph:nth-child(5){grid-column:3;grid-row:3}
+.collage>.ph:nth-child(6){grid-column:1;grid-row:4}
+.collage>.ph:nth-child(7){grid-column:2;grid-row:4}
+.collage>.ph:nth-child(8){grid-column:3;grid-row:4}
+.collage>.ph:nth-child(9){grid-column:1;grid-row:5}
+.collage>.ph:nth-child(10){grid-column:2;grid-row:5}
+.collage>.ph:nth-child(11){grid-column:3;grid-row:5;object-position:42% 50% !important}
+}
+html{scroll-padding-top:64px}
+.topnav{position:fixed !important;top:0;left:0;right:0;z-index:50 !important;gap:6px 10px !important;padding:12px clamp(16px, 2.4vw, 32px) !important;background:rgba(255, 255, 255,0.88);-webkit-backdrop-filter:saturate(1.2) blur(12px);backdrop-filter:saturate(1.2) blur(12px);border-bottom:1px solid rgba(58,42,44,0.07);animation:navin .6s ease 2s both}
+.topnav a{padding:6px 14px;border-radius:999px;transition:background .35s ease,box-shadow .35s ease,color .35s ease}
+.topnav a.on{color:#9E4652 !important;background:rgba(255,255,255,0.92);box-shadow:0 0 0 1.5px rgba(158,79,91,0.45),0 0 12px 3px rgba(255,255,255,0.95),0 0 22px rgba(158,79,91,0.32)}
+@media (max-width: 760px){.topnav{justify-content:center}}
+@keyframes navin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+/* v2: Apple-style glass nav + journey layout fixes */
+.topnav{background:transparent !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border-bottom:0 !important;box-shadow:0 0.5px 0 rgba(58,42,44,0);padding:10px clamp(16px,2.4vw,32px) !important;gap:2px !important;font-size:13.5px !important;letter-spacing:0.01em !important;transition:background-color .25s ease,box-shadow .25s ease}
+.topnav.scrolled{-webkit-backdrop-filter:blur(16px) saturate(1.05) !important;backdrop-filter:blur(16px) saturate(1.05) !important;background:rgba(255,255,255,0.04) !important;box-shadow:0 0.5px 0 rgba(58,42,44,0.03)}
+.topnav a{position:relative;z-index:1;padding:6px 15px !important;border-radius:999px;color:rgba(158,70,82,0.72) !important;font-weight:500 !important;transition:color .18s ease !important;transform:none !important;-webkit-tap-highlight-color:transparent}
+.topnav a:hover{color:#9E4652 !important;transform:none !important}
+.topnav a.on{color:#8A3A46 !important;background:transparent !important;box-shadow:none !important}
+.navpill{position:absolute;z-index:0;top:0;left:0;width:0;height:0;border-radius:999px;background:rgba(255,255,255,0.72);box-shadow:0 1px 2px rgba(58,42,44,0.06),0 2px 10px rgba(158,79,91,0.10),inset 0 0 0 0.5px rgba(158,79,91,0.22);transition:transform .2s cubic-bezier(.3,.8,.3,1),width .2s cubic-bezier(.3,.8,.3,1),opacity .15s ease;opacity:0;pointer-events:none;will-change:transform}
+.navpill.show{opacity:1}
+.navpill.instant{transition:none}
+@media (max-width:760px){.topnav{padding:8px 8px !important;font-size:13px !important}.topnav a{padding:6px 12px !important}}
+.jscroll{scrollbar-width:none !important}.jscroll::-webkit-scrollbar{display:none !important;width:0 !important}
+@media (min-width:761px){
+.journey{grid-template-columns:minmax(0,60fr) minmax(0,40fr) !important}
+.j-photo{margin-left:0 !important}
+.j-photo video,.j-photo img.gateimg{transform:none !important;object-position:50% 30% !important}
+.jfade{width:16% !important;background:linear-gradient(to right,#FFFFFF 0%,rgba(255, 255, 255,0.6) 40%,rgba(255, 255, 255,0) 100%) !important}
+}
+.j-photo img.gateimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.j-photo video,.j-photo img.gateimg{filter:brightness(1.07) saturate(0.82) contrast(0.95)}
+@media (min-width:761px){.jfade{width:24% !important;background:linear-gradient(to right,#FFFFFF 0%,rgba(255,255,255,0.75) 40%,rgba(255,255,255,0) 100%) !important}}
+@media (min-width:761px){.j-photo{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 86%,transparent 100%)}}
+.jhint{color:#9E4F5B !important;font-size:0.86em !important;font-weight:600;letter-spacing:1.6px !important;display:inline-flex;align-items:center;gap:8px;transition:opacity .4s ease}
+.jhint .jarrow{display:inline-block;animation:jbounce 1.6s ease-in-out infinite}
+.jhint.done{opacity:.45}.jhint.done .jarrow{animation:none}
+@keyframes jbounce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.jwrap{position:relative}
+.jtrack{position:absolute;top:6px;bottom:6px;right:-1px;width:5px;border-radius:5px;background:rgba(158,79,91,0.08);pointer-events:none}
+.jthumb{position:absolute;top:0;left:0;width:100%;height:44px;border-radius:5px;background:linear-gradient(180deg,#E6C0C5 0%,#D29AA2 100%);will-change:transform}
+/* one shared left edge for every section title (1240px column) */
+.jscroll{padding-left:10px !important;margin-left:-10px !important}
+@media (min-width:761px){.jpad{padding-left:max(clamp(20px,5vw,60px),calc(83.3333% - 620px)) !important}}
+/* packed word cloud (JS lays words out on a spiral; flex layout stays as fallback) */
+.cloud.packed{display:block !important;position:relative;padding:0 !important;gap:0 !important}
+.cloud.packed .cw{position:absolute !important;white-space:nowrap;line-height:1.1;order:0 !important}
+/* Research Focus: balanced left/right blocks */
+@media (min-width:761px){.pgroup{grid-template-columns:320px minmax(0,1fr) !important;column-gap:56px !important}}
+.pghead p:nth-child(1){font-size:2.3em !important}
+.pghead p:nth-child(2){margin-top:6px !important}
+.pghead p:nth-child(3){margin-top:4px !important;font-size:1em !important;line-height:1.55 !important}
+/* name: paler rose, slow continuous flowing shimmer (22 Dec ask) */
+.namegrad,.introname{--a:#D5A0A6 !important}
+.namegrad{background-image:linear-gradient(100deg,var(--a) 0%,var(--a) 13%,#F4E0DC 25%,var(--a) 37%,var(--a) 50%,var(--a) 63%,#F4E0DC 75%,var(--a) 87%,var(--a) 100%) !important;background-size:200% 100% !important}
+.il{background-image:linear-gradient(115deg,var(--a) 15%,#EECBCF 60%,var(--a) 100%) !important;background-size:100% 100% !important}
+.namegrad{animation:nameflow 10s linear infinite !important;will-change:background-position}
+@keyframes nameflow{from{background-position:0% 50%}to{background-position:100% 50%}}
+/* hero: subtitle + icons centred under the name, soft champagne gold (23 Dec ask) */
+.herostack{display:inline-flex;flex-direction:column;align-items:center;align-self:flex-start;max-width:100%}.herostack>div:first-child{width:auto !important}
+@media (max-width:760px){.herostack{align-self:center}}
+.herosub{text-align:center;color:#AA857C !important}
+.heroicons{justify-content:center}
+.heroicons a{color:#B9938A !important}
+.heroicons a[aria-label="ORCID"],.heroicons a[aria-label="LinkedIn"]{background:#B9938A !important;color:#FFFFFF !important}
+/* Journey: project label on its own line above the title (23 Dec ask: labels misaligned) */
+.plabel{display:block;margin:0 0 1px;line-height:1.5}
+.publink{color:inherit;text-decoration:underline;text-decoration-color:rgba(158,79,91,.35);text-underline-offset:3px;transition:color .2s,text-decoration-color .2s}.publink:hover{color:#9E4F5B;text-decoration-color:#9E4F5B}
+.papers{display:block;margin-top:3px;font-size:.86em;color:#A3918F;line-height:1.7}.pdot{color:#C9B3B5}
+.paperlink{color:#9E4F5B;font-weight:500;text-decoration:none;white-space:nowrap;border-bottom:1px solid rgba(158,79,91,.3);transition:border-color .2s}.paperlink:hover{border-bottom-color:#9E4F5B}
+.readit{color:#9E4F5B;font-weight:500;text-decoration:none;white-space:nowrap;border-bottom:1px solid rgba(158,79,91,.3)}.readit:hover{border-bottom-color:#9E4F5B}
+.cwslink{color:inherit;text-decoration:none;border-bottom:1px solid rgba(158,79,91,.28);transition:border-color .2s,color .2s}.cwslink:hover{color:#9E4F5B;border-bottom-color:#9E4F5B}
+.phraselink{color:inherit;text-decoration:none;border-bottom:1px solid rgba(158,79,91,.38);transition:color .2s,border-color .2s}.phraselink:hover{color:#9E4F5B;border-bottom-color:#9E4F5B}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.intro{display:none}}
+@media (prefers-reduced-motion: reduce){.namegrad{animation:nameflow 10s linear infinite !important}}
+@media (min-width:1080px){
+.lifewrap{display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr);column-gap:clamp(40px,4.5vw,64px);align-items:center}
+.lifewrap .lifeh{grid-column:1/-1}
+.lifewrap .lifetext{max-width:none !important;margin:0 !important}
+.lifewrap .lifetext p{font-size:1.2em !important;line-height:1.85 !important}
+.lifewrap .lifetext p+p{margin-top:4px !important}
+.lifewrap .collage .ph{border-width:5px !important}
+.lifewrap .collage figure.ph{padding:5px 5px 0 !important}
+.lifewrap .collage figure.ph figcaption{padding:4px 2px 6px !important;font-size:.88em !important}
+}
+</style>
+
+<style>
+/* Research Interests version C: the word cloud becomes three linked circles (24 Dec, her OK) */
+.cloud.morph .cw{z-index:1;transition:left 1.6s cubic-bezier(.4,0,.2,1),top 1.6s cubic-bezier(.4,0,.2,1),font-size 1.6s cubic-bezier(.4,0,.2,1),opacity 1.1s ease !important}
+.cloud.morph .cw.stepping{transition:left 1.1s cubic-bezier(.4,0,.2,1),top 1.1s cubic-bezier(.4,0,.2,1),font-size 1.1s cubic-bezier(.4,0,.2,1),transform 1.1s cubic-bezier(.4,0,.2,1),opacity .8s ease !important} /* 25 Dec: early cue (transform added) */
+.cloud.morph .cw:hover{transform:none}
+.cloud.morph.s-pale .cw:not(.stepping){transition:left 1.3s cubic-bezier(.4,0,.2,1),top 1.3s cubic-bezier(.4,0,.2,1),font-size 1.3s cubic-bezier(.4,0,.2,1),opacity 1.3s cubic-bezier(.2,.5,.4,1) !important} /* 25 Dec: early cue (was 1.6s / opacity 2.8s) */
+.cloud.morph .cw{pointer-events:none}
+.cloud.morph:not(.done){cursor:pointer}
+.cloud.done .cw,.cloud.done .bub,.cloud.done .ritag,.cloud.done .ricap,.cloud.done .rline .draw{transition:none !important}
+/* 25 Dec: early cue. As soon as the cloud is in view (even mid-scroll) the three key words lift a little and float, the other words go quieter.
+   JS puts .cue on the cloud, .ck on the three key words (with their start delays), .cq on the rest. Tune here: lift -.11em, scale 1.05, quiet .55 */
+@keyframes cwcue-in{from{transform:none}to{transform:translateY(-.11em) scale(1.05)}}
+@keyframes cwcue{from{transform:translateY(-.11em) scale(1.05)}to{transform:translateY(.02em) scale(1.015)}}
+.cloud.packed.cue .cw.ck{opacity:1;z-index:2}
+.cloud.packed.cue .cw.ck:not(.stepping){animation:cwcue-in .7s cubic-bezier(.3,.7,.3,1) both,cwcue 1.5s ease-in-out .7s infinite alternate}
+.cloud.packed.cue .cw.cq{opacity:.55;transition:transform .3s ease,opacity .9s ease}
+.cloud.packed.cue .cw.cq:hover{opacity:1;transition:transform .3s ease,opacity .3s ease}
+.rifig{position:absolute;inset:0;pointer-events:none;z-index:0}
+.rline{position:absolute;left:0;top:0;overflow:visible;z-index:1;pointer-events:none}
+.rline .draw{fill:none;stroke:#C08891;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1000;stroke-dashoffset:1000;transition:stroke-dashoffset 2.6s cubic-bezier(.45,0,.55,1)}
+.s-line .rline .draw{stroke-dashoffset:0}
+.rline .glow{fill:none;stroke:#C77E89;stroke-width:3;stroke-linecap:round;stroke-dasharray:46 954;opacity:0;transition:opacity 1.5s ease}
+.s-glow .rline .glow{opacity:.32;animation:ritravel 10s linear infinite}
+@keyframes ritravel{to{stroke-dashoffset:-1000}}
+.rline .qm{opacity:0;transition:opacity .9s ease}
+.rline .qmi{transform:translateY(5px) scale(.82);transition:transform 1s cubic-bezier(.3,1.35,.5,1)}
+.s-q .rline .qm{opacity:1}.s-q .rline .qmi{transform:none}
+.bub{position:absolute;box-sizing:border-box;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;opacity:0;transition:opacity .9s ease}
+.bub.phd{background:rgba(213,160,166,.20);border:1.3px solid rgba(158,79,91,.55)}
+.bub.next{background:rgba(185,147,138,.13);border:1.4px dashed rgba(170,133,124,.75)}
+.bt{display:flex;flex-direction:column;align-items:center;gap:4px;line-height:1.2}
+.bt b{font-weight:600;color:#3A2A2C;letter-spacing:-0.005em}
+.bt span{color:#7A6668;line-height:1.3;text-wrap:balance}
+.ritag{position:absolute;font-weight:600;letter-spacing:.06em;line-height:1.4;white-space:nowrap;opacity:0;transition:opacity 1s ease}
+.ritag.phd{color:#9E4F5B}.ritag.next{color:#AA857C}
+.s-tagphd .ritag.phd,.s-tagnext .ritag.next{opacity:1}
+.ricap{position:absolute;text-align:center;color:#7A6668;line-height:1.45;opacity:0;transition:opacity 1.2s ease}
+.s-cap .ricap{opacity:1}
+@media (prefers-reduced-motion:reduce){.rline .glow{display:none}}
+/* first screen: one line under the name, soft rose-nude like the subtitle (24 Dec) */
+.heroline{margin:20px 0 0;width:0;min-width:100%;text-align:center;text-wrap:balance;font-size:clamp(15px,1.3vw,18px);font-weight:400;line-height:1.6;letter-spacing:.2px;color:#AA857C}
+@media (max-width:760px){.heroline{width:auto;min-width:0;max-width:min(340px,100%);margin:16px auto 0;font-size:15px}}
+/* project stage labels: small dot + 2-3 words after the title (24 Dec) */
+.stage{display:inline-flex;align-items:center;gap:6px;margin-left:12px;font-size:.8em;font-weight:500;letter-spacing:.01em;color:#B36D78;white-space:nowrap;vertical-align:1px}
+.stage::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+@media (max-width:600px){.stage{margin-left:8px;font-size:.78em}}
+</style>
+<style>
+/* opening screen: the intro line also appears under the big name (24 Dec, her OK); 25 Dec her ask: about 1 s quicker (4.6 s to 3.6 s) */
+.intro{animation-name:introLift3 !important;animation-duration:3.6s !important}
+@keyframes introLift3{0%,80%{transform:none}100%{transform:translateY(-100%)}}
+.introline{margin:22px 0 0;padding:0 24px;max-width:620px;text-align:center;font-size:clamp(15px,1.7vw,21px);font-weight:400;line-height:1.6;letter-spacing:.2px;color:#B9938A;animation:introLineIn 3.6s ease both}
+@keyframes introLineIn{0%,20%{opacity:0;transform:translateY(8px)}34%,100%{opacity:1;transform:none}}
+.herotext{animation-delay:2.9s !important}
+</style>
+<style>
+
+#research .cloud{margin-top:6px}
+.rilead{margin:0 auto 26px;text-align:center;text-wrap:balance;max-width:760px;font-size:clamp(1.25em,2.2vw,1.6em);font-weight:500;line-height:1.4;letter-spacing:-0.01em;color:#3A2A2C}
+/* Research Interests questions, version 2 (round 2): two parts on one line, four questions in four equal columns.
+   Line and circles: solid for the first part, dashed for the second. Order in the HTML = order on a phone. */
+.qv2{margin:54px 0 0}
+.qv2-proj{margin:0;font-size:13px;font-weight:600;letter-spacing:.06em;line-height:1.4;color:#9E4F5B}
+.qv2-proj.qv2-p2{color:#AA857C}
+.qv2-step{position:relative;margin:0}
+.qv2-step::before{content:"";position:absolute;box-sizing:border-box;width:15px;height:15px;border-radius:50%;background:#F7ECED;border:1.3px solid #CA9EA5}
+.qv2-step.qv2-p2::before{background:#FFFFFF;border:1.4px dashed #BFA49D}
+.qv2-sub{margin:0;font-size:13px;font-weight:400;line-height:1.4;letter-spacing:.02em;color:#7A6668;white-space:nowrap}
+.qv2-q{margin:0;font-size:clamp(1.0625em,1.45vw,1.25em);font-weight:400;line-height:1.5;letter-spacing:-0.005em;color:#3A2A2C;text-wrap:balance}
+.qv2-q b{font-weight:600;color:#9E4F5B}
+/* tablet and desktop: the line runs across the top of the steps; from 761px two steps per row, from 1080px all four on one line */
+@media (min-width:761px){
+.qv2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.qv2-proj{grid-column:1 / 3;align-self:end;padding:0 24px 19px 0}
+.qv2-proj.qv2-p1{grid-row:1}
+.qv2-proj.qv2-p2{grid-row:3;padding-top:46px}
+.qv2-step{padding:27px clamp(26px,3vw,44px) 0 0;border-top:1.3px solid #CA9EA5}
+.qv2-step.qv2-p2{border-top:1.4px dashed #BFA49D}
+.qv2-step::before{left:0;top:-8px}
+.qv2-c1{grid-column:1;grid-row:2}
+.qv2-c2{grid-column:2;grid-row:2}
+.qv2-c3{grid-column:1;grid-row:4}
+.qv2-c4{grid-column:2;grid-row:4}
+.qv2-sub{position:absolute;left:15px;top:-1px;transform:translateY(-50%);padding:0 10px 0 8px;background:#FFFFFF}
+}
+@media (min-width:1080px){
+.qv2{grid-template-columns:repeat(4,minmax(0,1fr))}
+.qv2-proj.qv2-p2{grid-column:3 / 5;grid-row:1;padding-top:0}
+.qv2-step{padding-right:clamp(24px,2.7vw,40px)}
+.qv2-c3{grid-column:3;grid-row:2}
+.qv2-c4{grid-column:4;grid-row:2}
+}
+/* phone: the same line turned vertical on the left, four steps stacked */
+@media (max-width:760px){
+.qv2{margin-top:38px;padding-left:7px}
+.qv2-proj{padding:0 0 10px 26px;border-left:1.3px solid transparent}
+.qv2-proj.qv2-p2{border-left:1.4px dashed #BFA49D}
+.qv2-step{padding:0 0 28px 26px;border-left:1.3px solid #CA9EA5}
+.qv2-step.qv2-p2{border-left:1.4px dashed #BFA49D}
+.qv2-step.qv2-c4{padding-bottom:0}
+.qv2-step::before{left:-8px;top:6px}
+.qv2-c1::after{content:"";position:absolute;left:-3px;top:0;width:5px;height:6px;background:#FFFFFF}
+.qv2-sub{line-height:27px}
+.qv2-q{font-size:1.125em}
+}
+.secintro{margin:-10px 0 26px;max-width:760px;font-size:1.05em;line-height:1.7;color:#7A6668}
+.gintro{margin:0 0 20px;font-size:1em;line-height:1.65;color:#7A6668}
+.plist{list-style:none;margin:0;padding:0}
+.pitem{padding:0 0 26px}
+.ptitle{margin:0;font-size:1.05em;font-weight:600;line-height:1.5;color:#3A2A2C}
+.pmeta{display:block;margin:2px 0 0;font-size:.88em;line-height:1.5;color:#7A6668}
+.pbody{margin:6px 0 0;font-size:1em;line-height:1.65;color:#7A6668}
+.pdesign{margin:6px 0 0;font-size:.92em;line-height:1.6;color:#7A6668}.pdesign span{font-weight:600;color:#7A6668}
+.stage{display:inline-flex;align-items:center;gap:6px;margin-left:12px;font-size:.8em;font-weight:500;letter-spacing:.01em;color:#B36D78;white-space:nowrap;vertical-align:1px}
+.stage::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.stage.next{color:#AA857C}.stage.next::before{background:none;border:1.3px dashed currentColor;width:5px;height:5px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 56px;border-top:1px solid rgba(58, 42, 44, 0.13);padding-top:28px}
+@media (max-width:900px){.cgrid{grid-template-columns:1fr}}
+.mlist{margin:0;border-top:1px solid rgba(58, 42, 44, 0.13)}.mlist>div{display:grid;grid-template-columns:320px minmax(0,1fr);gap:4px 56px;padding:16px 0;border-bottom:1px solid rgba(58, 42, 44, 0.13)}
+.mlist dt{font-weight:600;color:#3A2A2C;line-height:1.6}.mlist dd{margin:0;color:#7A6668;line-height:1.6}
+@media (max-width:760px){.mlist>div{grid-template-columns:1fr}}
+.tlist{border-top:1px solid rgba(58, 42, 44, 0.13)}.trow{display:grid;grid-template-columns:320px minmax(0,1fr);gap:4px 56px;padding:18px 0;border-bottom:1px solid rgba(58, 42, 44, 0.13)}
+.tlab{margin:0;font-weight:600;color:#9E4F5B;line-height:1.7}.ttxt{margin:0;font-size:1.02em;line-height:1.75;color:#3A2A2C}
+.ttxt a{color:#9E4F5B;text-decoration:none;border-bottom:1px solid #9E4F5B}
+@media (max-width:760px){.trow{grid-template-columns:1fr}}
+.cloud.morph:hover .cw{opacity:1}
+#collaborations,#methods{padding-top:64px !important;padding-bottom:56px !important}
+</style>
+</head>
+<body>
+
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; color: #3A2A2C; background: #FFFFFF; line-height: 1.7; position: relative; overflow: hidden">
+
+
+
+<section id="home" style="position: relative; background: #FFFFFF">
+<nav class="topnav" aria-label="Main" style="position: absolute; top: 0; left: 0; z-index: 4; padding: 24px clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; font-size: 15px; letter-spacing: 1px">
+<a class="navl" href="#research" style="color: #9E4F5B; text-decoration: none; font-weight: 500">Research</a>
+<a class="navl" href="#publications" style="color: #9E4F5B; text-decoration: none; font-weight: 500">Publications</a>
+<a class="navl" href="#journey" style="color: #9E4F5B; text-decoration: none; font-weight: 500">Experience</a>
+<a class="navl" href="#life" style="color: #9E4F5B; text-decoration: none; font-weight: 500">Life</a>
+</nav>
+
+
+
+
+<img class="heroimg" src="assets/hero-v2.jpg" alt="Ying Ye in the Old Quad cloister at the University of Melbourne" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 30%; filter: saturate(0.85) brightness(1.06)">
+
+<div class="heroveil" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.86) 40%, rgba(255, 255, 255, 0.45) 56%, rgba(255, 255, 255, 0) 68%)"></div>
+
+<div class="hero" style="position: relative; z-index: 1">
+<div class="herotext" style="display: flex; flex-direction: column; justify-content: center; padding: 110px clamp(24px, 5vw, 72px) 80px; animation: riseIn 0.9s 1.5s ease both">
+<div class="herostack">
+<div style="position: relative; width: 100%; max-width: 760px; padding: 0">
+<div style="position: relative">
+
+
+
+<h1 class="namegrad" style="position: relative; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: clamp(60px, 10vw, 170px); margin-left: -0.008em; line-height: 0.95; letter-spacing: -0.012em; white-space: nowrap; --a: #9E4F5B">YING YE</h1>
+
+
+
+
+
+
+</div>
+</div>
+<div style="margin-top: 30px; display: flex; align-items: center; gap: 20px">
+<p class="herosub" style="margin: 0; font-size: clamp(13px, 1.2vw, 17px); font-weight: 400; letter-spacing: 2.5px; line-height: 1.8; color: #3A2A2C"><span style="white-space: nowrap">PhD Candidate, <a class="cwslink" href="https://education.unimelb.edu.au/cws" target="_blank" rel="noopener">Centre for Wellbeing Science</a></span><br><span style="white-space: nowrap">The University of Melbourne</span></p>
+</div>
+<p class="heroline">The same life event lifts some people and sets others back. I want to know why. My PhD looks at two things that could explain it: what people need, and what they do to shape their own lives.</p>
+<div class="heroicons" style="margin-top: 22px; display: flex; align-items: center; gap: 20px">
+<a class="navl" href="https://scholar.google.com/citations?user=tViTLjMAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" style="display: inline-flex; color: #7A6668; text-decoration: none"><svg width="26" height="24" viewBox="0 0 26 24" aria-hidden="true"><path d="M13 3 1 10l12 7 12-7z" fill="currentColor"/><path d="M6 13.5v4.5c0 1.6 3.1 3 7 3s7-1.4 7-3v-4.5l-7 4z" fill="currentColor"/></svg></a>
+<a class="navl" href="https://orcid.org/0000-0002-7581-9753" target="_blank" rel="noopener" aria-label="ORCID" style="display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #7A6668; color: #FFFFFF; font: 700 11px -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-decoration: none">iD</a>
+<a class="navl" href="https://www.linkedin.com/in/ying-ye-86099b366/" target="_blank" rel="noopener" aria-label="LinkedIn" style="display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 4px; background: #7A6668; color: #FFFFFF; font: 700 13px -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-decoration: none">in</a>
+<a class="navl" href="mailto:ying.ye.1@student.unimelb.edu.au" aria-label="Email Ying Ye" title="ying.ye.1@student.unimelb.edu.au" style="display: inline-flex; color: #7A6668; text-decoration: none"><svg width="26" height="24" viewBox="0 0 26 24" aria-hidden="true"><rect x="2" y="4" width="22" height="16" rx="3" fill="currentColor"/><path d="M4 7l9 6.5L22 7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</div>
+</div>
+
+</div>
+<div aria-hidden="true" class="intro" style="position: absolute; inset: 0; z-index: 5; background: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 0; box-sizing: border-box; pointer-events: none">
+
+<div style="position: relative; display: inline-block; font-size: clamp(80px, 15vw, 250px)">
+<span class="introname" style="display: block; overflow: hidden; padding: 0.06em 0.04em 0.12em; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 1em; line-height: 1; letter-spacing: -0.015em; white-space: nowrap; --a: #9E4F5B"><span class="il" style="animation-delay: 0.15s">Y</span><span class="il" style="animation-delay: 0.22s">I</span><span class="il" style="animation-delay: 0.29s">N</span><span class="il" style="animation-delay: 0.36s">G</span><span class="il" style="animation-delay: 0.43s">&#160;</span><span class="il" style="animation-delay: 0.50s">Y</span><span class="il" style="animation-delay: 0.57s">E</span></span>
+
+</div>
+<p class="introline" aria-hidden="true">The same life event lifts some people and sets others back. I want to know why.</p>
+
+</div>
+</section>
+
+<section id="about" style="position: relative; overflow: hidden; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px) 60px; min-height: 820px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center">
+
+
+
+
+<img src="assets/about-bg.jpg" alt="" aria-hidden="true" style="position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; object-position: 100% 60%; filter: blur(30px) brightness(1.3) saturate(0.45)">
+<img class="aboutfg" src="assets/about.jpg" alt="Ying Ye standing in front of a red-brick building on the Parkville campus" style="position: absolute; top: 0; right: calc(-1 * min(6vw, 100px)); height: 100%; width: min(52%, 700px); object-fit: cover; object-position: 32% 50%; filter: brightness(0.97) saturate(0.85) contrast(0.96) sepia(0.04); -webkit-mask-image: linear-gradient(to right, transparent 0%, #000000 32%); mask-image: linear-gradient(to right, transparent 0%, #000000 32%)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 255, 255, 0.97) 0%, rgba(255, 255, 255, 0.93) 50%, rgba(255, 255, 255, 0.45) 70%, rgba(255, 255, 255, 0.08) 86%)"></div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; height: 90px; background: linear-gradient(to bottom, #FFFFFF 0%, rgba(255, 255, 255, 0) 100%); opacity: 0.9"></div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: linear-gradient(to top, #FFFFFF 0%, rgba(255, 255, 255, 0) 100%); opacity: 0.9"></div>
+<div class="rv" style="position: relative; z-index: 1; max-width: 1240px; width: 100%; margin: 0 auto; color: #3A2A2C; text-shadow: none">
+<div class="abouttext" style="max-width: min(540px, 48%)">
+<h2 style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">About</h2>
+<div style="font-size: 1.1em; line-height: 1.8">
+<p style="margin: 0 0 22px">My background is in psychology. Watching Tal Ben-Shahar’s Harvard course on positive psychology was my starting point. My first papers are on gratitude and on childhood maltreatment.</p>
+<p style="margin: 0 0 22px">My PhD is supervised by Gavin Slemp, Jacqui Francis and Lara Mossman. It draws on self-determination theory, which names three basic psychological needs: autonomy, competence and relatedness. Life crafting is what people do, on their own initiative, to build their life. My PhD follows these needs from childhood to old age, then asks how they and life crafting go together over weeks and from day to day. I lead all three studies.</p>
+<p style="margin: 0 0 22px">The next step comes from my own life. It changed a great deal in early adulthood, and for the better: a turning point. Some people do not seem to have one. My next project asks why.</p>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="research" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 class="rv" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Research Interests</h2>
+<p class="rilead">What helps people live well as their lives change?</p>
+<div class="cloud" role="list">
+
+<span role="listitem" class="cw" style="font-size: 2.7em; font-weight: 600; color: #9E4F5B;">Basic psychological needs</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #3A2A2C;">Life transitions</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #3A2A2C;">Self-determination theory</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Life trajectories</span>
+
+<span role="listitem" class="cw" style="font-size: 2.5em; font-weight: 600; color: #9E4F5B;">Life crafting</span>
+
+<span role="listitem" class="cw" style="font-size: 2.5em; font-weight: 600; color: #9E4F5B;">Life events</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #7A6668;">Wellbeing</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #3A2A2C;">Lifespan development</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Positive psychology</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Youth mental health</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Positive affect</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Positive experiences</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #3A2A2C;">Turning points</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Job crafting</span>
+
+<span role="listitem" class="cw" style="font-size: 1.2em; font-weight: 400; color: #7A6668;">Positive youth development</span>
+
+<span role="listitem" class="cw" style="font-size: 1.6em; font-weight: 500; color: #3A2A2C;">Personality</span>
+
+</div>
+<div class="qv2">
+<p class="qv2-proj qv2-p1">Basic psychological needs and life&nbsp;crafting</p>
+<div class="qv2-step qv2-p1 qv2-c1">
+<p class="qv2-sub">Study 1</p>
+<p class="qv2-q"><b>When</b> in life are people’s basic psychological needs met well, and when less&nbsp;so?</p>
+</div>
+<div class="qv2-step qv2-p1 qv2-c2">
+<p class="qv2-sub">Studies 2 and 3</p>
+<p class="qv2-q"><b>How</b> are these needs linked to the ways people shape their own lives, over weeks and from day to&nbsp;day?</p>
+</div>
+<p class="qv2-proj qv2-p2">Life events and turning&nbsp;points</p>
+<div class="qv2-step qv2-p2 qv2-c3">
+<p class="qv2-sub">Planning</p>
+<p class="qv2-q"><b>Why</b> does a major life event become a turning point for some people and not for&nbsp;others?</p>
+</div>
+<div class="qv2-step qv2-p2 qv2-c4">
+<p class="qv2-q"><b>What</b> changes in a person afterwards, and does their personality change&nbsp;too?</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 class="rv" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Research Projects</h2>
+
+<div class="pgroups">
+<div class="rv pgroup" style="border-top: 1px solid rgba(58, 42, 44, 0.13); padding: 34px 0 10px">
+<div class="pghead">
+<p style="margin: 0; font-size: 2.6em; font-weight: 200; line-height: 1; color: #9E4F5B">01</p>
+<p style="margin: 10px 0 0; font-size: 1.35em; font-weight: 500; letter-spacing: -0.01em; line-height: 1.25">Basic psychological needs and life crafting</p>
+<p style="margin: 8px 0 0; font-size: 1.05em; line-height: 1.55; color: #7A6668">What people need to live well, and how they shape their own lives</p>
+</div>
+<div>
+<p class="gintro">Three studies, each at a different time scale. I lead all three.</p>
+<ul class="plist">
+<li class="pitem">
+<p class="ptitle">Study 1: Needs across the lifespan<span class="stage">Draft complete</span></p>
+<p class="pbody">If we knew when in life people’s basic psychological needs are least well met, we would know where to start helping. We do not yet have that picture from studies that followed people over time. This meta-analysis builds it for each of the three needs, from childhood to old age.</p><p class="pdesign"><span>Design:</span> multilevel meta-analysis of about 100 longitudinal studies.</p>
+</li><li class="pitem">
+<p class="ptitle">Study 2: Needs and life crafting among teachers<span class="stage">Preparing to submit</span></p>
+<p class="pbody">Some people do much more than others to shape their own lives. I wanted to know whether their needs are also better met, and whether that is a lasting difference between people or something that changes within one person.</p><p class="pdesign"><span>Design:</span> three waves, six weeks apart; 1,271 teachers at wave 1, surveyed by our research team; cross-lagged and random-intercept cross-lagged panel models.</p>
+</li><li class="pitem">
+<p class="ptitle">Study 3: Needs and life crafting in daily life<span class="stage">Ethics approved</span></p>
+<p class="pbody">Days differ: on some, a person does a lot to shape their work and their life, and on others very little. The question is whether the days on which a person does more are also the days on which their needs are better met.</p><p class="pdesign"><span>Design:</span> 12-day daily diary with working adults; multilevel models.</p>
+</li>
+</ul>
+</div>
+</div><div class="rv pgroup" style="border-top: 1px solid rgba(58, 42, 44, 0.13); padding: 34px 0 10px">
+<div class="pghead">
+<p style="margin: 0; font-size: 2.6em; font-weight: 200; line-height: 1; color: #9E4F5B">02</p>
+<p style="margin: 10px 0 0; font-size: 1.35em; font-weight: 500; letter-spacing: -0.01em; line-height: 1.25">Life events and turning points</p>
+<p style="margin: 8px 0 0; font-size: 1.05em; line-height: 1.55; color: #7A6668">What happens when life changes a lot</p>
+</div>
+<div>
+
+<ul class="plist">
+<li class="pitem">
+<p class="ptitle">First study<span class="stage next">Planning</span></p>
+<p class="pbody">Why does the same life event lift some people and set others back? We know how wellbeing changes on average after such events, but much less about why people differ. My work on needs and life crafting asks what helps people live well; this project asks what helps when life changes a lot.</p><p class="pdesign"><span>Design:</span> long-running Australian household panel data.</p>
+</li>
+</ul>
+</div>
+</div><div class="rv pgroup" style="border-top: 1px solid rgba(58, 42, 44, 0.13); padding: 34px 0 10px">
+<div class="pghead">
+<p style="margin: 0; font-size: 2.6em; font-weight: 200; line-height: 1; color: #9E4F5B">03</p>
+<p style="margin: 10px 0 0; font-size: 1.35em; font-weight: 500; letter-spacing: -0.01em; line-height: 1.25">What I have found so far</p>
+
+</div>
+<div>
+<p class="gintro">Before and alongside my PhD, I have studied young people: their strengths and resources, and hardship in childhood. The PhD adds what people do themselves, and looks across the whole lifespan.</p>
+<ul class="plist">
+<li class="pitem">
+<p class="ptitle">Adolescent risk and protection</p>
+<p class="pbody">Students in 16 secondary schools in China were surveyed twice in one school year. I grouped them by their protective resources as well as their risks, and found five profiles that predicted who got worse, on outcomes from wellbeing to suicidality. What I most want schools to know is that one group goes unnoticed: students with almost no signs of risk, who look fine, but who have few protective resources and the lowest wellbeing. I came up with the idea, ran the analysis and wrote the paper.</p><p class="pdesign"><span>Design:</span> two waves (5,723 students at the start, 2,678 in the analysis of change); latent profile analysis and multilevel models.</p>
+</li><li class="pitem">
+<p class="ptitle">Gratitude and social wellbeing</p><span class="pmeta">Acta Psychologica Sinica, 2023</span>
+<p class="pbody">Gratitude and social wellbeing (the sense of belonging and contributing to society) each predicted the other, over seven months among 482 university students and from one day to the next across 21 days among 248. I designed the study, collected the data, ran the analysis and wrote the paper.</p>
+</li><li class="pitem">
+<p class="ptitle">Childhood maltreatment</p><span class="pmeta">The Journal of Positive Psychology, 2024; Journal of Behavioral Addictions, 2025; first author</span>
+<p class="pbody">In a 14-day diary study of 483 university students, those who reported more emotional maltreatment in childhood reported lower social wellbeing, over and above their individual wellbeing, and lower gratitude accounted for part of that link. A meta-analysis of 51 studies, which I designed and ran, found a moderate link between childhood maltreatment and problematic smartphone use (r = .26).</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="collaborations" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div class="rv" style="max-width: 1240px; margin: 0 auto">
+<h2 style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Collaborations</h2>
+<p class="secintro">Projects with other research groups. In three of the four, I ran the analysis and drafted the paper or a large part of it.</p>
+<ul class="plist cgrid">
+<li class="pitem">
+<p class="ptitle">Beyond deficits</p><span class="pmeta">team project, in progress</span>
+<p class="pbody">Led by a colleague, this project compares age-matched cohorts over time, to see how young people’s strengths and wellbeing have changed relative to older adults; as a core member I helped shape the direction of the analysis and drafted part of the results.</p>
+</li><li class="pitem">
+<p class="ptitle">Emotional intelligence and resilience in healthcare</p><span class="pmeta">BMC Medical Education, 2026; second author</span>
+<p class="pbody">In this meta-analysis of 34 studies (8,515 participants), emotional intelligence and resilience were positively related (r = .52), more strongly among practitioners than among students; I did the screening, data extraction and analysis, wrote the first draft and drafted the replies to reviewers.</p>
+</li><li class="pitem">
+<p class="ptitle">AI in health professions education</p><span class="pmeta">under review; second author</span>
+<p class="pbody">This three-level meta-analysis asks what works, for whom and under what conditions when health professions students learn with AI; I did most of the screening, the data extraction and the analysis, and wrote most of the draft.</p>
+</li><li class="pitem">
+<p class="ptitle">Digital flourishing in adolescents</p><span class="pmeta">Chinese Journal of Clinical Psychology, 2025; second author</span>
+<p class="pbody">Among 516 secondary school students surveyed three times over ten months, those who reported more positive experiences online later reported higher wellbeing, partly by way of greater resilience; I worked out the model, analysed the data and wrote the first draft.</p>
+</li>
+</ul>
+</div>
+</section>
+
+<section id="methods" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div class="rv" style="max-width: 1240px; margin: 0 auto">
+<h2 style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Methods</h2>
+<p class="secintro">Methods I have used in my own analyses.</p>
+<dl class="mlist"><div><dt>Change over time (panel and daily diary data)</dt><dd>multilevel models, cross-lagged panel models (including random-intercept), latent growth curves</dd></div><div><dt>Meta-analysis</dt><dd>three-level models, meta-regression</dd></div><div><dt>Measurement and subgroups</dt><dd>confirmatory factor analysis, measurement invariance, latent profile analysis</dd></div><div><dt>Machine learning</dt><dd>random forests, k-means clustering</dd></div><div><dt>Software</dt><dd>R, Mplus, SPSS, Python</dd></div></dl>
+</div>
+</section>
+
+<section id="publications" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 class="rv" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Publications</h2>
+<p class="rv" style="margin: 0 0 8px; font-size: 0.8em; letter-spacing: 2px; text-transform: uppercase; color: #7A6668">Selected publications</p>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid rgba(58, 42, 44, 0.13)">
+<li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2025</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Childhood maltreatment and problematic smartphone use: A multilevel, meta-analytic review</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668"><strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Zhu, N., Su, J., Zhao, J., &amp; Kong, F. · <em>Journal of Behavioral Addictions</em>, 14(2), 644–659 · <a href="https://doi.org/10.1556/2006.2025.00050" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/CM_PSU_meta.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2024</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Childhood emotional maltreatment predicts social well-being beyond individual well-being: A daily diary study</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668"><strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Zhu, N., Zhao, J., Yang, X., Wang, Q., &amp; Kong, F. · <em>The Journal of Positive Psychology</em> · <a href="https://doi.org/10.1080/17439760.2024.2427582" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/JOPP.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2023</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">The relationship between gratitude and social well-being: Evidence from a longitudinal study and a daily diary investigation</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668"><strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Zhang, L., Zhao, J., &amp; Kong, F. · <em>Acta Psychologica Sinica</em>, 55(7), 1087–1098 · <a href="https://doi.org/10.3724/SP.J.1041.2023.01087" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/GR_SWB_E.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF (English)</a> · <a href="publication/GR_SWB.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF (Chinese)</a></p>
+<p style="margin: 6px 0 0; font-size: 0.92em; line-height: 1.6; color: #7A6668; font-style: italic">Published in Chinese; the English version is a translation of the original.</p>
+</div>
+</li>
+</ul><p class="rv" style="margin: 34px 0 8px; font-size: 0.8em; letter-spacing: 2px; text-transform: uppercase; color: #7A6668">Other publications</p>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid rgba(58, 42, 44, 0.13)">
+<li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2026</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">The relationship between emotional intelligence and resilience in healthcare practitioners and students: A multilevel meta-analysis</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">He, Q., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Liang, J., &amp; Zheng, B. · <em>BMC Medical Education</em>, 26, 404 · <a href="https://doi.org/10.1186/s12909-026-08619-8" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="https://link.springer.com/content/pdf/10.1186/s12909-026-08619-8.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2025</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">The longitudinal relationship between digital flourishing and mental health in adolescents: The mediating role of psychological resilience</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Ni, S., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Yao, W., Xue, Y., &amp; Hou, H. · <em>Chinese Journal of Clinical Psychology</em>, 33(3), 583–588 · <a href="https://doi.org/10.16128/j.cnki.1005-3611.2025.03.025" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/DF_MH.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF (Chinese)</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2024</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Longitudinal effect of gratitude on prosocial behavior among young adults: Evidence from the bi-factor model of gratitude</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Zhu, N., Li, C., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Zhang, L., &amp; Kong, F. · <em>Journal of Happiness Studies</em>, 25, 3 · <a href="https://doi.org/10.1007/s10902-024-00731-0" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/GR_PB.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2024</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Gratitude and depressive symptoms in Chinese nurses: From a self-determination theory perspective</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Hao, Y., Bai, C., Wang, T., Zhang, C., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Zhao, J., &amp; Kong, F. · <em>Worldviews on Evidence-Based Nursing</em>, 21(5), 554–560 · <a href="https://doi.org/10.1111/wvn.12735" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/GR_DEP_nurses.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2023</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Childhood maltreatment and gratitude: A multilevel, meta-analytic review</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Zhu, N., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Li, C., Wang, R., &amp; Kong, F. · <em>Trauma, Violence, &amp; Abuse</em> · <a href="https://doi.org/10.1177/15248380231185305" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/CM_gr_meta.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2023</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Childhood emotional but not physical or sexual maltreatment predicts prosocial behavior in late adolescence: A daily diary study</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Kong, F., Zhu, N., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Li, C., Zhang, L., &amp; Li, W. · <em>Child Abuse &amp; Neglect</em>, 139, 106123 · <a href="https://doi.org/10.1016/j.chiabu.2023.106123" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/CEM_Pro.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">2022</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Being grateful every day will pay off: A daily diary investigation on relationships between gratitude and well-being in Chinese young adults</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Zhang, L., Li, W., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Yang, K., Jia, N., &amp; Kong, F. · <em>The Journal of Positive Psychology</em> · <a href="https://doi.org/10.1080/17439760.2022.2131606" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">DOI</a> · <a href="publication/dGR_WB.pdf" target="_blank" rel="noopener" style="color: #9E4F5B; text-decoration: none; font-weight: 500">PDF</a></p>
+
+</div>
+</li>
+</ul><p class="rv" style="margin: 34px 0 8px; font-size: 0.8em; letter-spacing: 2px; text-transform: uppercase; color: #7A6668">Under review</p>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid rgba(58, 42, 44, 0.13)">
+<li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">—</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Risk and protective profiles predicting mental health deterioration among Chinese adolescents: A multilevel, person-centered study across 16 secondary schools</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668"><strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Hou, H., Yao, W., Wang, B., Zhu, Q., &amp; Ni, S.</p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">—</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">Childhood maltreatment and prosocial behavior: A multilevel, meta-analytic review</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Zhu, N., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, Li, C., Wang, R., &amp; Kong, F.</p>
+
+</div>
+</li><li class="rv pub" style="padding: 24px 0; border-top: 1px solid rgba(58, 42, 44, 0.13)">
+<p style="margin: 0; font-size: 0.8em; letter-spacing: 2px; color: #9E4F5B">—</p>
+<div>
+<p style="margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.5">What works, for whom, and under what conditions? A three-level meta-analysis of effects of artificial intelligence on learning outcomes in health professions students</p>
+<p style="margin: 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">He, Q., <strong style="color: #3A2A2C; font-weight: 600">Ye, Y.</strong>, &amp; Liang, J.</p>
+
+</div>
+</li>
+</ul>
+</div>
+</section>
+
+<section id="journey" style="position: relative; background: #FFFFFF">
+<div class="journey">
+<div class="jpad" style="padding: 90px clamp(20px, 5vw, 60px) 70px">
+<h2 class="rv" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Journey</h2>
+<div class="jscroll" tabindex="0" aria-label="Journey timeline, newest first; scroll for earlier" style="position: relative; max-height: 760px; overflow-y: auto; padding-right: 14px; -webkit-mask-image: linear-gradient(to bottom, #000000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000000 82%, transparent 100%)">
+<div class="jline" style="padding-left: 35px; border-left: 2px solid rgba(58, 42, 44, 0.13); padding-bottom: 60px">
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">Aug 2025 – present</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">PhD candidate, Centre for Wellbeing Science, The University of Melbourne (candidature confirmed 2026; expected completion 2029)</p>
+<p style="margin: 4px 0 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Needs and life crafting. Over the years I had noticed that my own needs were better met at some times than at others. My first study asks whether that is a general pattern.</p>
+</div>
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">Jun 2024 – Sep 2026</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">Research Assistant (part-time), Tsinghua University, with Shiguang Ni and Hanchao Hou</p>
+<p style="margin: 4px 0 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Mental health in secondary school students.</p>
+</div>
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">Jun 2024 – Feb 2026</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">Research Assistant (part-time), The University of Hong Kong, with Helen Qing He</p>
+<p style="margin: 4px 0 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Meta-analyses in health professions education.</p>
+</div>
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">Sep – Dec 2023</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">Research Assistant, The Hong Kong Polytechnic University</p>
+
+</div>
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">2021 – 2023</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">Master of Applied Psychology, Shaanxi Normal University, with Feng Kong</p>
+<p style="margin: 4px 0 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Gratitude and childhood maltreatment. I wanted to do research in positive psychology, so for my master’s I chose a group that works in it.</p>
+</div>
+<div class="rv" style="position: relative; margin-bottom: 45px">
+<span aria-hidden="true" style="position: absolute; left: -43px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #9E4F5B; border: 2px solid #FFFFFF"></span>
+<p style="margin: 0 0 8px; font-size: 0.8em; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #9E4F5B">2017 – 2021</p>
+<p style="margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.5">BSc in Psychology, Henan University</p>
+<p style="margin: 4px 0 0; font-size: 1.05em; line-height: 1.65; color: #7A6668">Meaning in life. I need what I do to feel meaningful, and I thought that must matter to other people too. Thesis: family socioeconomic status and delayed gratification, with meaning in life as the mediator.</p>
+</div>
+</div>
+</div>
+<p class="jhint" style="margin: 26px 0 0; font-size: 0.8em; letter-spacing: 1.5px; text-transform: uppercase; color: #7A6668">Scroll for earlier <span class="jarrow" aria-hidden="true">&#8595;</span></p>
+</div>
+<div class="j-photo" style="position: relative; max-height: 900px; overflow: hidden">
+<video src="assets/gate.mp4" poster="assets/gate-poster.jpg" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" aria-label="Ying Ye standing at the entrance of the University of Melbourne" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 28%; transform: translateX(10%) scale(1.12); transform-origin: 50% 18%; background: #F5F3F2"></video>
+<div class="jfade" aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 34%; height: 100%; background: linear-gradient(to right, #FFFFFF 0%, #FFFFFF 12%, transparent 100%); pointer-events: none"></div>
+</div>
+</div>
+</section>
+
+<section id="service" style="position: relative; background: #FFFFFF; padding: 100px clamp(20px, 5vw, 60px)">
+<div class="rv" style="max-width: 1240px; margin: 0 auto">
+<h2 style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Mentoring, Teaching &amp; Service</h2>
+<div class="tlist"><div class="trow"><p class="tlab">Mentoring</p><p class="ttxt">Program Leader, <a class="phraselink" href="https://psycn2none.github.io/" target="_blank" rel="noopener">PsyCN2none</a> (2025 to present), a volunteer program that helps students from China apply for PhDs abroad. Each mentee meets their mentor individually once or twice. So far 26 of the program’s 38 mentees have PhD offers, and so do all three applicants I mentored myself.</p></div><div class="trow"><p class="tlab">Teaching</p><div><p class="ttxt">Each year I organise an introduction session and workshops on CVs, statements of purpose and interviews for PsyCN2none. One workshop in 2025 was open to the public and drew about 40 people.</p><p class="ttxt" style="margin-top:10px">Psychology Teaching Intern, Jiying Primary School, September to December 2020: taught one lesson on emotion management, marked assignments for a class of 50 and helped with classroom management.</p></div></div><div class="trow"><p class="tlab">Talks</p><p class="ttxt">2026, Faculty of Education, The University of Melbourne: two talks on the adolescent risk and protection study, at the Graduate Research Symposium (27 October) and the Faculty’s Research Conference (28 October).</p></div><div class="trow"><p class="tlab">Reviewing</p><p class="ttxt">Ad hoc reviewer for Applied Psychology: Health and Well-Being, BMC Psychology, Child &amp; Family Social Work, Current Psychology and Psychological Reports.</p></div><div class="trow"><p class="tlab">Awards and scholarships</p><p class="ttxt">Melbourne Research Scholarship, The University of Melbourne (from 2025) · Graduate Academic Scholarship, Shaanxi Normal University (2021, 2022) · Second Prize, national “Challenge Cup” student academic competition (2018, 2023) · Outstanding Graduate, Henan University (2021)</p></div></div>
+</div>
+</section>
+
+<section id="life" style="position: relative; background: #FFFFFF; padding: 110px clamp(20px, 5vw, 60px) 120px; overflow: hidden">
+<div class="lifewrap" style="max-width: 1240px; margin: 0 auto">
+<h2 class="rv lifeh" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Outside Research</h2>
+<div class="rv lifetext" style="max-width: 720px; margin-bottom: 56px">
+<p style="margin: 0 0 14px; font-size: 1.1em; line-height: 1.8">I love anything with a ball. At university, I captained my faculty’s women’s basketball team and spent two years on the university team, playing in the provincial championships. This year I picked up tennis, and now I’m on court most days. If you play too, let’s have a hit!</p>
+<p style="margin: 0 0 14px; font-size: 1.1em; line-height: 1.8">In my free time, I love travelling and going out with friends. On my own, I enjoy walks and music, and now and then I cook.</p>
+<p style="margin: 0; font-size: 1.1em; line-height: 1.8">I’m also a big animal lover, with two cats: Phil, a grey and white one, and Xiaomi, a fluffy orange one.</p>
+</div>
+
+<div class="rv collage" aria-label="Photos from outside research" style="position: relative; width: 100%; aspect-ratio: 1100 / 1080">
+<img class="ph" src="assets/life-forest2.jpg" alt="Ying Ye smiling on a forest trail" loading="lazy" style="position: absolute; left: 0%; top: 2%; width: 27%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 35%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(-3deg); z-index: 1">
+<img class="ph" src="assets/beach.jpg" alt="Ying Ye on a beach with sailboats" loading="lazy" style="position: absolute; left: 25%; top: 0%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 30%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(3deg); z-index: 2">
+<img class="ph" src="assets/jacaranda.jpg" alt="Ying Ye under a jacaranda tree" loading="lazy" style="position: absolute; left: 48%; top: 3%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 60%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(-2deg); z-index: 3">
+<img class="ph" src="assets/about-red.jpg" alt="Ying Ye in a red dress with the Melbourne skyline" loading="lazy" style="position: absolute; left: 72%; top: 0%; width: 25%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 70%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(4deg); z-index: 4">
+<img class="ph" src="assets/night.jpg" alt="Ying Ye on a Melbourne street at night" loading="lazy" style="position: absolute; left: 2%; top: 34%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 55%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(3deg); z-index: 5">
+<img class="ph" src="assets/flowers-friend.jpg" alt="Ying Ye and a friend by red flowers and a brick wall" loading="lazy" style="position: absolute; left: 26%; top: 31%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 35%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(-3deg); z-index: 6">
+<img class="ph" src="assets/life-smile-lilac.jpg" alt="Ying Ye smiling in a leafy park" loading="lazy" style="position: absolute; left: 50%; top: 35%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 30%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(2deg); z-index: 7">
+<figure class="ph" style="position: absolute; left: 75%; top: 34%; width: 22%; margin: 0; padding: 7px 7px 0; background: #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); transform: rotate(5deg); z-index: 8">
+<img src="assets/cat.jpg" alt="Phil, Ying Ye’s grey and white cat" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 45%; background: #F5F3F2">
+<figcaption style="padding: 6px 2px 8px; text-align: center; font-size: 0.95em; font-style: italic; letter-spacing: 1px; color: #3A2A2C">Phil</figcaption>
+</figure>
+<figure class="ph" style="position: absolute; left: 6%; top: 65%; width: 23%; margin: 0; padding: 7px 7px 0; background: #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); transform: rotate(-4deg); z-index: 9">
+<img src="assets/xiaomi-lying.jpg" alt="Xiaomi, Ying Ye’s orange cat" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 50%; background: #F5F3F2">
+<figcaption style="padding: 6px 2px 8px; text-align: center; font-size: 0.95em; font-style: italic; letter-spacing: 1px; color: #3A2A2C">Xiaomi</figcaption>
+</figure>
+<img class="ph" src="assets/kick.jpg" alt="Ying Ye mid-kick on campus under yellow wattle" loading="lazy" style="position: absolute; left: 38%; top: 62%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 55%; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(-3deg); z-index: 10">
+<img class="ph" src="assets/daisies.jpg" alt="Ying Ye laughing among daisies" loading="lazy" style="position: absolute; left: 70%; top: 64%; width: 24%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 42% center; border: 7px solid #FFFFFF; border-radius: 4px; box-shadow: 0 16px 40px rgba(60, 30, 30, 0.16); background: #F5F3F2; transform: rotate(2deg); z-index: 11">
+</div>
+
+
+
+
+</div>
+</section>
+
+<footer id="contact" style="position: relative; background: #FFFFFF; overflow: hidden">
+<img src="assets/sky.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; opacity: 0.32; filter: saturate(0.7)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, #FFFFFF 0%, rgba(255, 255, 255, 0.6) 35%, rgba(255, 255, 255, 0.5) 70%, rgba(255, 255, 255, 0.75) 100%); pointer-events: none"></div>
+<div class="rv" style="position: relative; padding: 130px clamp(20px, 5vw, 60px) 30px; display: flex; flex-direction: column; align-items: center; text-align: center">
+<h2 style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Contact</h2>
+<p style="margin: 0 0 30px; max-width: 560px; font-size: 1.1em; line-height: 1.8; color: #3A2A2C">Happy to talk about basic psychological needs, life crafting and life events, or about applying for a PhD abroad.</p>
+<p class="contactemail" style="margin: 0 0 14px; font-size: 1.2em; font-weight: 400; letter-spacing: 0.3px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px"><button type="button" onclick="copyEmail()" title="Click to copy" aria-label="Copy email address ying.ye.1@student.unimelb.edu.au" style="padding: 0; border: 0; border-bottom: 1px solid rgba(158, 79, 91, 0.45); background: none; color: #3A2A2C; font: inherit; letter-spacing: inherit; cursor: pointer">ying.ye.1@student.unimelb.edu.au</button><span id="copied" role="status" hidden style="font-size: 13px; letter-spacing: 0.5px; color: #9E4F5B">Copied ✓</span></p>
+<p style="margin: 0 0 30px; font-size: 1em; letter-spacing: 1px; color: #3A2A2C"><a class="cwslink" href="https://education.unimelb.edu.au/cws" target="_blank" rel="noopener">Centre for Wellbeing Science</a> · The University of Melbourne · Parkville, Australia</p>
+<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
+
+<div class="cats" aria-label="My cats Phil and Xiaomi">
+<img class="cat1" src="assets/phil.png" alt="Phil, a grey and white cat">
+<img class="cat2" src="assets/xiaomi.png" alt="Xiaomi, an orange and white cat">
+</div>
+
+<a class="navl" href="https://scholar.google.com/citations?user=tViTLjMAAAAJ&amp;hl=en" target="_blank" rel="noopener" style="padding: 9px 18px; border: 1px solid rgba(58, 42, 44, 0.13); border-radius: 30px; background: rgba(255, 255, 255, 0.7); color: #3A2A2C; text-decoration: none; font-size: 0.9em; letter-spacing: 1px">Google Scholar</a>
+<a class="navl" href="https://orcid.org/0000-0002-7581-9753" target="_blank" rel="noopener" style="padding: 9px 18px; border: 1px solid rgba(58, 42, 44, 0.13); border-radius: 30px; background: rgba(255, 255, 255, 0.7); color: #3A2A2C; text-decoration: none; font-size: 0.9em; letter-spacing: 1px">ORCID</a>
+<a class="navl" href="https://www.linkedin.com/in/ying-ye-86099b366/" target="_blank" rel="noopener" style="padding: 9px 18px; border: 1px solid rgba(58, 42, 44, 0.13); border-radius: 30px; background: rgba(255, 255, 255, 0.7); color: #3A2A2C; text-decoration: none; font-size: 0.9em; letter-spacing: 1px">LinkedIn</a>
+</div>
+
+<a class="sticker" href="mailto:ying.ye.1@student.unimelb.edu.au" aria-label="Email Ying Ye" style="">
+<span class="bubble" style="background: #FFFFFF; color: #9E4F5B">Come say hi!</span>
+<img src="assets/contact-me.png" alt="Ying Ye, cut-out photo">
+</a>
+
+<div class="cspacer" aria-hidden="true" style="height: 110px"></div>
+</div>
+</footer>
+</div>
+
+<script>
+function copyEmail(){var em='ying.ye.1@student.unimelb.edu.au';function done(){var s=document.getElementById('copied');s.hidden=false;clearTimeout(window.__ct);window.__ct=setTimeout(function(){s.hidden=true},1800)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(em).then(done,fallback)}else{fallback()}
+function fallback(){var t=document.createElement('textarea');t.value=em;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t);done()}}
+(function(){var nav=document.querySelector('.topnav');if(nav){var links=[].slice.call(nav.querySelectorAll('a'));var pill=document.createElement('span');pill.className='navpill';pill.setAttribute('aria-hidden','true');nav.insertBefore(pill,nav.firstChild);
+var map={research:'research',projects:'research',collaborations:'research',methods:'research',publications:'publications',journey:'journey',service:'journey',life:'life',contact:'life'};var secs=Object.keys(map).map(function(id){return document.getElementById(id)}).filter(Boolean);var tick=false,lock=0,shown=null;
+function place(a,instant){if(!a){pill.classList.remove('show');shown=null;return}if(instant||!pill.classList.contains('show'))pill.classList.add('instant');pill.style.width=a.offsetWidth+'px';pill.style.height=a.offsetHeight+'px';pill.style.transform='translate('+a.offsetLeft+'px,'+a.offsetTop+'px)';pill.offsetWidth;pill.classList.add('show');requestAnimationFrame(function(){pill.classList.remove('instant')});shown=a}
+function setCur(cur,instant){var act=null;links.forEach(function(a){var on=a.getAttribute('href')==='#'+cur;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');act=a}else a.removeAttribute('aria-current')});if(act!==shown||instant)place(act,instant)}
+function upd(){tick=false;nav.classList.toggle('scrolled',window.scrollY>12);if(Date.now()<lock)return;var y=window.innerHeight*0.4,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<=y)cur=map[s.id]});if((window.innerHeight+window.scrollY)>=document.documentElement.scrollHeight-4)cur='life';setCur(cur)}
+function req(){if(!tick){tick=true;requestAnimationFrame(upd)}}
+links.forEach(function(a){a.addEventListener('click',function(){setCur(a.getAttribute('href').slice(1));lock=Date.now()+900})});
+window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',function(){if(shown)place(shown,true);req()});upd()}
+var vids=[].slice.call(document.querySelectorAll('video'));function playOne(v){v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}function playAll(){vids.forEach(playOne)}
+function fallback(v){if(!v.parentNode||v.__fb)return;v.__fb=1;var ok=false;function moving(){ok=true}v.addEventListener('timeupdate',function(){if(v.currentTime>0.1)moving()});v.addEventListener('playing',moving);
+setTimeout(function(){if(ok||(!v.paused&&v.currentTime>0.1))return;var im=new Image();im.onload=function(){if(ok||!v.parentNode)return;im.className='gateimg';im.alt=v.getAttribute('aria-label')||'';im.decoding='async';v.parentNode.replaceChild(im,v);vids=vids.filter(function(x){return x!==v})};im.src=v.currentSrc||v.getAttribute('src')},2200)}
+playAll();if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){playOne(e.target);fallback(e.target)}})},{threshold:0.1});vids.forEach(function(v){io.observe(v)})}else{vids.forEach(fallback)}
+['touchstart','touchend','click','scroll','keydown'].forEach(function(ev){window.addEventListener(ev,function(){playAll()},{passive:true,once:true})});document.addEventListener('visibilitychange',function(){if(!document.hidden)playAll()})})();
+
+(function(){var sc=document.querySelector('.jscroll');if(!sc)return;var w=document.createElement('div');w.className='jwrap';sc.parentNode.insertBefore(w,sc);w.appendChild(sc);var tr=document.createElement('div');tr.className='jtrack';tr.setAttribute('aria-hidden','true');var th=document.createElement('div');th.className='jthumb';tr.appendChild(th);w.appendChild(tr);var hint=document.querySelector('.jhint');
+var tH=0,max=0,H=44,tk=false;
+function measure(){var ch=sc.clientHeight,sh=sc.scrollHeight;if(sh<=ch+2){tr.style.display='none';if(hint)hint.style.display='none';max=0;return}tr.style.display='';if(hint)hint.style.display='';tH=tr.clientHeight;max=sh-ch;draw()}
+function draw(){tk=false;if(!max)return;var st=sc.scrollTop,f=Math.min(1,Math.max(0,st/max));th.style.transform='translate3d(0,'+((tH-H)*f).toFixed(1)+'px,0)';if(hint)hint.classList.toggle('done',st>=max-8)}
+sc.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(draw)}},{passive:true});window.addEventListener('resize',measure);window.addEventListener('load',measure);measure()})();
+</script>
+<script>
+/* Research Interests: word cloud becomes three linked circles (preview, version C) */
+{
+const box = document.querySelector('.cloud');
+const words = [...box.querySelectorAll('.cw')];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const INFRAME = window.parent !== window;
+
+/* the three circles: key = cloud word, sub = small line, tone = colour family */
+const BUB = {
+  bn: { word: 'Basic psychological needs', name: 'Basic<br>psychological needs', sub: 'What people need<br>to live well', tone: 'phd' },
+  lc: { word: 'Life crafting', name: 'Life crafting', sub: 'How people shape<br>their lives', tone: 'phd' },
+  ev: { word: 'Life events', name: 'Life events', sub: 'When life<br>changes a lot', tone: 'next' }
+};
+/* who meets first: swap to [['ev','bn'],['lc']] to bring Life events in first */
+const JOIN = [['bn', 'lc'], ['ev']];
+const PERS = 'Personality';
+const CAPTION = 'Next I study how the three work together.';
+
+const byText = t => words.find(w => w.textContent.trim() === t);
+const keyEls = {}; for (const k in BUB) keyEls[k] = byText(BUB[k].word);
+const persEl = byText(PERS);
+const pale = words.filter(w => !Object.values(keyEls).includes(w) && w !== persEl);
+/* 25 Dec: early cue. The three key words float (.ck, one after the other), the rest go quieter (.cq), while .cue is on the cloud */
+Object.keys(keyEls).forEach((k, i) => { keyEls[k].classList.add('ck'); keyEls[k].style.animationDelay = (i * 0.25).toFixed(2) + 's,' + (i * 0.25 + 0.7).toFixed(2) + 's'; });   // rise, then float: each word 0.25 s after the one before
+words.forEach(w => { if (!w.classList.contains('ck')) w.classList.add('cq'); });
+let cueT = 0;
+const cueOn = () => { if (RM || box.classList.contains('cue')) return; box.classList.add('cue'); cueT = performance.now(); };
+const cueOff = () => { box.classList.remove('cue'); cueT = 0; };
+const FS0 = words.map(w => w.style.fontSize);
+const WT = w => getComputedStyle(w).fontWeight;
+let lastW = 0;
+
+let fig = null, fin = null, played = false, done = false, timers = [];
+
+/* measure text at a given size without touching the real word */
+function meas(html, fs, weight, maxW, lh) {
+  const s = document.createElement('span');
+  s.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;font-size:${fs}px;font-weight:${weight};line-height:${lh || 1.2};${maxW ? 'width:' + maxW + 'px;white-space:normal;text-wrap:balance' : 'white-space:nowrap'}`;
+  s.innerHTML = html; box.appendChild(s);
+  const r = { w: s.offsetWidth, h: s.offsetHeight }; s.remove(); return r;
+}
+
+/* ---------- final layout ---------- */
+/* The PhD pair sits on top (needs left, crafting right); Life events below. */
+function layout(W) {
+  const wide = W >= 900;
+  const R = wide ? 122 : Math.max(66, Math.min(95, (W - 24) / 3.65));
+  const d = 1.55 * R, hgt = d * Math.sqrt(3) / 2;
+  const inner = 1.38 * R;                               // widest name line allowed
+  let nameFs = wide ? 17 : (W < 500 ? 13 : 15); const subFs = wide ? 12.5 : 11;
+  while (nameFs > 10 && Object.values(BUB).some(b => meas(b.name, nameFs, 600).w > inner)) nameFs -= 0.5;
+  let showSub = true;
+  for (const k in BUB) if (meas(BUB[k].sub, subFs, 400).w > 1.3 * R) showSub = false;
+  const paleFs = wide ? 15 : 13, persFs = wide ? 17 : 14, tagFs = wide ? 13 : 12;
+  const persW = meas(PERS, persFs, WT(persEl)).w, persH = persFs * 1.25;
+  const capFs = wide ? 14 : 13, capW = Math.min(W - 8, wide ? 460 : 330);
+  const capH = meas(CAPTION, capFs, 400, capW, 1.45).h;
+  const tagH = tagFs * 1.4, nextW = meas('Next', tagFs, 600).w, phdW = meas('Now', tagFs, 600).w;
+
+  /* local coordinates: x relative to the figure's centre line, y from the figure top */
+  const bnC = { x: -d / 2, y: tagH + 10 + R }, lcC = { x: d / 2, y: tagH + 10 + R };
+  const evC = { x: 0, y: bnC.y + hgt };
+  const C = { bn: bnC, lc: lcC, ev: evC };
+  const cent = { x: 0, y: (bnC.y + lcC.y + evC.y) / 3 };
+  /* Personality and Next hang off the lower sides of the Life events circle */
+  const ox = 0.766 * (R + 14), oy = 0.643 * (R + 14);
+  const persPos = { x: ox, y: evC.y + oy };
+  const nextPos = { x: -ox - nextW, y: evC.y + oy };
+  const phdPos = { x: 0, y: 0 };
+  const capY = Math.max(evC.y + R + 16, evC.y + oy + persH + 10);
+  const figH = capY + capH;
+  const figL = Math.min(-d / 2 - R, nextPos.x), figR = Math.max(d / 2 + R, persPos.x + persW);
+
+  /* apart stage, in local coordinates (from the centroid outwards) */
+  const apart = {};
+  for (const k in C) {
+    const v = { x: C[k].x - cent.x, y: C[k].y - cent.y }, n = Math.hypot(v.x, v.y);
+    apart[k] = { x: v.x / n * 0.3 * R, y: v.y / n * 0.3 * R, s: 0.7 };
+  }
+  /* where each name block sits inside its circle (away from the overlaps) */
+  const sx = wide ? 0.2 * R : 0.15 * R;
+  const shift = { bn: { x: -sx, y: -0.06 * R }, lc: { x: sx, y: -0.06 * R }, ev: { x: 0, y: 0.14 * R } };
+
+  /* the other words fade out where they stand, so only the three circles are left (her ask, 24 Dec) */
+  const out = { R, d, wide, nameFs, subFs, paleFs, persFs, tagFs, capFs, showSub, capW, apart, shift, pale: [] };
+  const cx = W / 2 - (figL + figR) / 2, figTop = 10, H = figH + 24;
+  const g = p => ({ x: cx + p.x, y: figTop + p.y });
+  out.H = H; out.cx = cx; out.C = {};
+  for (const k in C) out.C[k] = g(C[k]);
+  out.cent = g(cent);
+  out.pers = g(persPos); out.next = g(nextPos);
+  out.phd = { x: cx + phdPos.x, y: figTop + phdPos.y };
+  out.cap = { x: (W - capW) / 2, y: figTop + capY };
+  if (out.pers.x + persW > W - 2) out.pers.x = W - 2 - persW;
+  if (out.next.x < 2) out.next.x = 2;
+  return out;
+}
+
+/* ---------- initial cloud packing into a box of height H ---------- */
+function pack(W, H) {
+  box.classList.add('packed'); box.style.fontSize = '';
+  words.forEach(w => { w.style.left = w.style.top = ''; });
+  let sc = 1;
+  for (let tries = 0; tries < 8; tries++) {
+    const info = words.map((w, i) => ({ w, i, f: parseFloat(getComputedStyle(w).fontSize) || 16, bw: w.offsetWidth, bh: w.offsetHeight }));
+    const ord = info.slice().sort((a, b) => b.f - a.f || a.i - b.i);
+    const gx = Math.max(10, W * 0.018), gy = 2, r = Math.min(4.2, Math.max(1.2, W / H * 0.95));
+    const rowH = Math.min(...info.map(z => z.bh)) * 0.92;
+    const P = []; let bx0 = 0, by0 = 0, bx1 = 0, by1 = 0;
+    ord.forEach(o => {
+      let best = null, bs = 1e18, found = 0;
+      for (let t = 0; t < 6000; t++) {
+        const a = t * 0.07, rad = 1.2 * a;
+        const x = rad * Math.cos(a) * r - o.bw / 2, y = Math.round(rad * Math.sin(a) / rowH) * rowH - o.bh / 2;
+        let ok = true;
+        for (const q of P) if (x < q.x + q.w + gx && x + o.bw + gx > q.x && y < q.y + q.h + gy && y + o.bh + gy > q.y) { ok = false; break; }
+        if (!ok) continue;
+        const nx0 = Math.min(bx0, x), nx1 = Math.max(bx1, x + o.bw), ny0 = Math.min(by0, y), ny1 = Math.max(by1, y + o.bh);
+        const hw = Math.max(-nx0, nx1) / r, hh = Math.max(-ny0, ny1), cx = (x + o.bw / 2) / r, cy = y + o.bh / 2;
+        const s2 = Math.pow(Math.max(hw, hh), 2) * 2 + hw * hw + hh * hh + 0.6 * (cx * cx + cy * cy);
+        if (s2 < bs) { bs = s2; best = { x, y }; }
+        if (++found > 260) break;
+      }
+      if (!best) best = { x: 0, y: by1 + gy };
+      P.push({ o, x: best.x, y: best.y, w: o.bw, h: o.bh });
+      bx0 = Math.min(bx0, best.x); bx1 = Math.max(bx1, best.x + o.bw); by0 = Math.min(by0, best.y); by1 = Math.max(by1, best.y + o.bh);
+    });
+    const w0 = bx1 - bx0, h0 = by1 - by0;
+    if ((w0 <= W && h0 <= H - 10) || tries === 7) {
+      const ox = (W - w0) / 2 - bx0, oy = (H - h0) / 2 - by0;
+      P.forEach(q => { q.o.w.style.left = Math.round(q.x + ox) + 'px'; q.o.w.style.top = Math.round(q.y + oy) + 'px'; });
+      return;
+    }
+    sc *= Math.max(0.8, Math.min(W / w0, (H - 10) / h0)) * 0.98; box.style.fontSize = sc + 'em';
+  }
+}
+
+/* ---------- the figure (circles, line, question mark, tags) ---------- */
+function arcPath(F) {
+  const rr = F.R + 6;
+  const C = F.C, cen = F.cent;
+  const inter = (a, b) => {
+    const p = C[a], q = C[b], dd = Math.hypot(q.x - p.x, q.y - p.y), h = Math.sqrt(rr * rr - dd * dd / 4);
+    const mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2, ux = (q.x - p.x) / dd, uy = (q.y - p.y) / dd;
+    const c1 = { x: mx - uy * h, y: my + ux * h }, c2 = { x: mx + uy * h, y: my - ux * h };
+    return Math.hypot(c1.x - cen.x, c1.y - cen.y) > Math.hypot(c2.x - cen.x, c2.y - cen.y) ? c1 : c2;
+  };
+  const X = { evlc: inter('ev', 'lc'), lcbn: inter('lc', 'bn'), bnev: inter('bn', 'ev') };
+  const f = p => p.x.toFixed(1) + ' ' + p.y.toFixed(1), A = (lg, sw, p) => ` A${rr} ${rr} 0 ${lg} ${sw} ${f(p)}`;
+  return 'M' + f(X.bnev) + A(1, 1, X.lcbn) + A(1, 1, X.evlc) + A(1, 1, X.bnev) + A(0, 0, X.lcbn) + A(0, 0, X.evlc) + A(0, 0, X.bnev);
+}
+
+function build(F) {
+  if (fig) fig.remove();
+  fig = document.createElement('div'); fig.className = 'rifig'; fig.setAttribute('aria-hidden', 'true');
+  const ns = 'http://www.w3.org/2000/svg', W = box.clientWidth;
+  fig.innerHTML = `<svg class="rline" width="${W}" height="${F.H}" viewBox="0 0 ${W} ${F.H}">
+    <defs><filter id="riglow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter></defs>
+    <path class="draw" d="${arcPath(F)}" pathLength="1000"/>
+    <path class="glow" d="${arcPath(F)}" pathLength="1000" filter="url(#riglow)"/>
+    <g class="qm" transform="translate(${F.cent.x.toFixed(1)} ${F.cent.y.toFixed(1)})"><g class="qmi">
+      <circle r="${F.wide ? 17 : 14}" fill="#FFFFFF"/>
+      <path d="M-5.6 -6.8 C-5.6 -12.6 5.6 -12.6 5.6 -6.6 C5.6 -2.4 0 -2.2 0 2.6" fill="none" stroke="#B9707B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="8.6" r="1.9" fill="#B9707B"/></g></g></svg>`;
+  for (const k in BUB) {
+    const b = document.createElement('div'), c = F.C[k], sh = F.shift[k];
+    b.className = 'bub ' + BUB[k].tone; b.dataset.k = k;
+    b.style.cssText = `left:${c.x - F.R}px;top:${c.y - F.R}px;width:${2 * F.R}px;height:${2 * F.R}px`;
+    b.innerHTML = `<div class="bt" style="transform:translate(${sh.x.toFixed(1)}px,${sh.y.toFixed(1)}px)">
+      <b style="font-size:${F.nameFs}px;white-space:nowrap">${BUB[k].name}</b>${F.showSub ? `<span style="font-size:${F.subFs}px;white-space:nowrap">${BUB[k].sub}</span>` : ''}</div>`;
+    fig.appendChild(b);
+  }
+  const tag = (cls, txt, x, y, centre) => { const t = document.createElement('div'); t.className = 'ritag ' + cls; t.textContent = txt;
+    t.style.cssText = `top:${y}px;font-size:${F.tagFs}px;` + (centre ? `left:${x}px;transform:translateX(-50%)` : `left:${x}px`); fig.appendChild(t); };
+  tag('phd', 'Now', F.phd.x, F.phd.y, true);
+  tag('next', 'Next', F.next.x, F.next.y, false);
+  const cap = document.createElement('div'); cap.className = 'ricap'; cap.innerHTML = CAPTION;
+  cap.style.cssText = `left:${F.cap.x}px;top:${F.cap.y}px;width:${F.capW}px;font-size:${F.capFs}px`; fig.appendChild(cap);
+  box.appendChild(fig);
+}
+
+/* ---------- states ---------- */
+const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+function setPale(F) {
+  pale.forEach(w => { w.style.opacity = '0'; });
+  const s = persEl.style; s.left = F.pers.x + 'px'; s.top = F.pers.y + 'px'; s.setProperty('font-size', F.persFs + 'px', 'important'); s.opacity = '.8';
+}
+function bubT(k, mode) {                 // transform for a circle at a given stage
+  const a = fin.apart[k]; if (mode === 'apart') return `translate(${a.x}px,${a.y}px) scale(${a.s})`; return 'none';
+}
+function finalState() {
+  box.classList.add('morph', 'done'); box.classList.remove('cue');   /* 25 Dec: early cue */
+  setPale(fin);
+  for (const k in keyEls) keyEls[k].style.opacity = '0';
+  fig.querySelectorAll('.bub').forEach(b => { b.style.opacity = '1'; b.style.transform = 'none'; });
+  fig.classList.add('s-tagphd', 's-tagnext', 's-line', 's-q', 's-cap'); if (!RM) fig.classList.add('s-glow');
+  done = true;
+}
+function bump(k, from, ms, delay, contactAt) {
+  const el = fig.querySelector(`.bub[data-k="${k}"]`), a = fin.apart[k], R = fin.R;
+  const n = Math.hypot(a.x, a.y) || 1, ux = -a.x / n, uy = -a.y / n, ang = Math.atan2(uy, ux) * 180 / Math.PI;
+  const sq = (sa, sb) => `rotate(${ang}deg) scale(${sa},${sb}) rotate(${-ang}deg)`;
+  const kf = [
+    { transform: `translate(${a.x}px,${a.y}px) scale(${a.s})`, offset: 0, easing: 'cubic-bezier(.45,0,.75,.6)' },
+    { transform: `translate(${ux * 0.035 * R}px,${uy * 0.035 * R}px) ${sq(0.93, 1.05)}`, offset: contactAt, easing: 'cubic-bezier(.3,.6,.4,1)' },
+    { transform: `translate(${-ux * 0.025 * R}px,${-uy * 0.025 * R}px) ${sq(1.015, 0.99)}`, offset: contactAt + (1 - contactAt) * 0.45, easing: 'ease-in-out' },
+    { transform: 'translate(0px,0px) scale(1)', offset: 1 }
+  ];
+  at(delay, () => { el.style.transform = 'none'; el.animate(kf, { duration: ms, fill: 'backwards' }); });
+}
+function give(k, fromK, delay) {        // a joined circle yields a little when the next one arrives
+  const el = fig.querySelector(`.bub[data-k="${k}"]`), c = fin.C[k], o = fin.C[fromK];
+  const n = Math.hypot(c.x - o.x, c.y - o.y), ux = (c.x - o.x) / n, uy = (c.y - o.y) / n, m = 0.04 * fin.R;
+  at(delay, () => el.animate([{ transform: 'none' }, { transform: `translate(${ux * m}px,${uy * m}px)`, offset: 0.4 }, { transform: 'none' }], { duration: 900, easing: 'ease-in-out' }));
+}
+function play() {
+  if (played || !fin) return; played = true;
+  if (RM) { finalState(); return; }
+  cueOn();
+  box.classList.add('morph');
+  /* 1. the other words fade out and make room; three words step out.
+     25 Dec: early cue. The cue has already shown that something is coming, so the run-up is short (was: fade at 1000, step at 3200, first meeting at 5100).
+     B = start of the fade: 300 ms, or later so that the cue has been on for at least 1.1 s; S = step-out; first meeting at S + 1900 as before */
+  const B = Math.round(Math.max(300, 1100 - (performance.now() - cueT))), S = B + 700;
+  at(B, () => { box.classList.add('s-pale'); setPale(fin); });
+  for (const k in keyEls) {
+    const w = keyEls[k], c = fin.C[k], a = fin.apart[k], sh = fin.shift[k], nf = fin.nameFs * a.s, m = meas(w.textContent, nf, 600);
+    at(S, () => {
+      /* hand the floating word over without a jump: freeze where the float is now, stop the float (.stepping), then ease back to no transform while it travels */
+      const t = getComputedStyle(w).transform; w.style.transform = t && t !== 'none' ? t : 'none';
+      w.classList.add('stepping'); void w.offsetWidth; w.style.transform = 'none';
+      w.style.left = (c.x + a.x + sh.x * a.s - m.w / 2) + 'px'; w.style.top = (c.y + a.y + sh.y * a.s - m.h / 2) + 'px'; w.style.setProperty('font-size', nf + 'px', 'important'); });
+    at(S + 900, () => { w.style.opacity = '0'; });
+  }
+  fig.querySelectorAll('.bub').forEach(b => { b.style.transform = bubT(b.dataset.k, 'apart'); });
+  at(S + 800, () => fig.querySelectorAll('.bub').forEach(b => { b.style.opacity = '1'; }));
+  /* 2. first meeting, pause, second meeting */
+  const [g1, g2] = JOIN, T1 = S + 1900, D1 = 1500, P = 600, T2 = T1 + D1 + P, D2 = 1500, CONTACT = 0.55;
+  const arrived = new Set();
+  const tags = () => { if (arrived.has('bn') && arrived.has('lc')) fig.classList.add('s-tagphd'); if (arrived.has('ev')) fig.classList.add('s-tagnext'); };
+  g1.forEach(k => bump(k, 'apart', D1, T1, CONTACT));
+  at(T1 + D1, () => { g1.forEach(k => arrived.add(k)); tags(); });
+  g2.forEach(k => { bump(k, 'apart', D2, T2, CONTACT); g1.forEach(j => give(j, k, T2 + D2 * CONTACT - 120)); });
+  at(T2 + D2, () => { g2.forEach(k => arrived.add(k)); tags(); });
+  /* 3. one line round all three, then the question mark and the caption */
+  const TL = T2 + D2 + 300;
+  at(TL, () => fig.classList.add('s-line'));
+  at(TL + 2800, () => fig.classList.add('s-q'));
+  at(TL + 3400, () => fig.classList.add('s-cap'));
+  at(TL + 4400, () => { fig.classList.add('s-glow'); done = true; box.classList.remove('cue'); });
+}
+
+function setup() {
+  timers.forEach(clearTimeout); timers = [];
+  const W = box.clientWidth; if (!W) return; lastW = W;
+  box.classList.remove('morph', 'done', 's-pale');
+  words.forEach((w, i) => { w.classList.remove('stepping'); ['left', 'top', 'opacity', 'font-size', 'transform'].forEach(p => w.style.removeProperty(p)); if (FS0[i]) w.style.fontSize = FS0[i]; });
+  box.classList.add('packed');
+  fin = layout(W);
+  box.style.height = Math.ceil(fin.H) + 'px';
+  pack(W, fin.H);
+  build(fin);
+  played = false; done = false;
+  post();
+}
+function post() { if (INFRAME) parent.postMessage({ rih: Math.ceil(document.body.getBoundingClientRect().height), id: location.hash.slice(1) }, '*'); }
+
+try {
+  setup();
+  if (RM) play();
+  else {
+    /* start only once the whole cloud is on screen (or fills most of a small screen) and scrolling has come to rest */
+    let st;
+    const navH = () => { const n = document.querySelector('.topnav'); return n ? n.getBoundingClientRect().bottom : 0; };
+    const inPlace = () => { const r = box.getBoundingClientRect(), vh = window.innerHeight, top = Math.max(r.top, Math.max(0, navH())), bot = Math.min(r.bottom, vh), room = vh - Math.max(0, navH()); return r.height > 0 && (bot - top) >= Math.min(r.height, room) * 0.85; /* 25 Dec: was 0.92, which missed a nav-link jump on an 800 px tall laptop screen */ };
+    const stopWatch = () => { clearTimeout(st); removeEventListener('scroll', watch); removeEventListener('resize', watch); };
+    const watch = () => { clearTimeout(st); if (played) return; st = setTimeout(() => { if (!played && inPlace()) { stopWatch(); play(); } }, 400); };
+    addEventListener('scroll', watch, { passive: true }); addEventListener('resize', watch);
+    if (document.readyState === 'complete') watch(); else addEventListener('load', watch);
+    addEventListener('message', e => { if (e.data === 'play') { stopWatch(); play(); } else if (e.data === 'replay') { stopWatch(); setup(); play(); } });
+    /* 25 Dec: early cue. On once a good part of the cloud is in view, with no wait for scrolling to stop; off when the cloud has left the screen, so it starts afresh next time */
+    new IntersectionObserver(es => { const e = es[es.length - 1]; if (played) return; if (!e.isIntersecting) cueOff(); else if (e.intersectionRatio >= 0.38) cueOn(); }, { threshold: [0, 0.4] }).observe(box);
+  }
+  const skip = () => { if (played && !done) { timers.forEach(clearTimeout); timers = []; fig.getAnimations({ subtree: true }).forEach(a => a.finish()); finalState(); } };
+  new IntersectionObserver(es => { if (!es[0].isIntersecting) skip(); }, { threshold: 0 }).observe(box);
+  box.addEventListener('click', () => { if (played && !done) { timers.forEach(clearTimeout); timers = []; fig.getAnimations({ subtree: true }).forEach(a => a.finish()); finalState(); } });
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (box.clientWidth === lastW) return; const was = played; setup(); if (was) { played = true; finalState(); } }, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!played) setup(); });
+} catch (e) {
+  console.error(e);
+  if (fig) fig.remove(); box.classList.remove('packed', 'morph', 'cue'); box.style.height = box.style.fontSize = '';
+  words.forEach((w, i) => { ['left', 'top', 'opacity', 'font-size', 'transform'].forEach(p => w.style.removeProperty(p)); if (FS0[i]) w.style.fontSize = FS0[i]; });
+}
+}
+</script>
+<script>
+/* Journey: slow auto-scroll when the section comes into view (23 Dec ask) */
+(function(){var sc=document.querySelector('.jscroll');if(!sc||!('IntersectionObserver' in window))return;
+var speed=9,inView=false,hover=false,idleUntil=0,done=false,pos=0,last=0,raf=0;
+function max(){return sc.scrollHeight-sc.clientHeight;}
+function step(t){raf=0;if(done||!inView)return;var dt=last?Math.min((t-last)/1000,0.1):0;last=t;
+ if(!hover&&Date.now()>idleUntil){if(Math.abs(sc.scrollTop-pos)>2)pos=sc.scrollTop;pos+=speed*dt;if(pos>=max()-1){pos=max();done=true;}sc.scrollTop=pos;}
+ else{pos=sc.scrollTop;}
+ raf=requestAnimationFrame(step);}
+function go(){if(!raf&&!done){last=0;raf=requestAnimationFrame(step);}}
+function poke(){idleUntil=Date.now()+4000;pos=sc.scrollTop;}
+['wheel','touchstart','pointerdown','keydown'].forEach(function(e){sc.addEventListener(e,poke,{passive:true});});
+sc.addEventListener('mouseenter',function(){hover=true;});sc.addEventListener('mouseleave',function(){hover=false;idleUntil=Date.now()+1500;});
+new IntersectionObserver(function(es){es.forEach(function(e){inView=e.isIntersecting;if(inView){if(!idleUntil)idleUntil=Date.now()+1200;go();}});},{threshold:0.45}).observe(sc);
+})();
+</script>
+</body>
+</html>
