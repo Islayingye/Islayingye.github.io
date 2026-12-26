@@ -244,7 +244,7 @@ html{scroll-padding-top:64px}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.intro{display:none}}
 @media (prefers-reduced-motion: reduce){.namegrad{animation:nameflow 10s linear infinite !important}}
 @media (min-width:1080px){
-.lifewrap{display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr);column-gap:clamp(40px,4.5vw,64px);align-items:center}
+.lifewrap{display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr);column-gap:clamp(40px,4.5vw,64px);align-items:start}
 .lifewrap .lifeh{grid-column:1/-1}
 .lifewrap .lifetext{max-width:none !important;margin:0 !important}
 .lifewrap .lifetext p{font-size:1.2em !important;line-height:1.85 !important}
@@ -813,7 +813,7 @@ html{scroll-padding-top:64px}
 <h2 class="rv lifeh" style="margin: 0 0 34px; font-size: clamp(2.6em, 5vw, 4em); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; color: #9E4F5B">Outside Research</h2>
 <div class="rv lifetext" style="max-width: 720px; margin-bottom: 56px">
 <p style="margin: 0 0 14px; font-size: 1.1em; line-height: 1.8">I love anything with a ball. At university, I captained my faculty’s women’s basketball team and spent two years on the university team, playing in the provincial championships. This year I picked up tennis, and now I’m on court most days. If you play too, let’s have a hit!</p>
-<p style="margin: 0 0 14px; font-size: 1.1em; line-height: 1.8">In my free time, I love travelling and going out with friends. On my own, I enjoy walks and music, and now and then I cook.</p>
+<p style="margin: 0 0 14px; font-size: 1.1em; line-height: 1.8">In my free time, I love travelling and going out with friends. On my own, I enjoy walks and music, and I like cooking from time to time.</p>
 <p style="margin: 0; font-size: 1.1em; line-height: 1.8">I’m also a big animal lover, with two cats: Phil, a grey and white one, and Xiaomi, a fluffy orange one.</p>
 </div>
 
@@ -1207,6 +1207,27 @@ function poke(){idleUntil=Date.now()+4000;pos=sc.scrollTop;}
 ['wheel','touchstart','pointerdown','keydown'].forEach(function(e){sc.addEventListener(e,poke,{passive:true});});
 sc.addEventListener('mouseenter',function(){hover=true;});sc.addEventListener('mouseleave',function(){hover=false;idleUntil=Date.now()+1500;});
 new IntersectionObserver(function(es){es.forEach(function(e){inView=e.isIntersecting;if(inView){if(!idleUntil)idleUntil=Date.now()+1200;go();}});},{threshold:0.45}).observe(sc);
+})();
+</script>
+<script>
+(function(){
+  var c=document.createElement('canvas').getContext('2d');
+  function fix(){
+    document.querySelectorAll('section h2').forEach(function(h){
+      h.style.marginLeft='';
+      var t=(h.textContent||'').trim(); if(!t) return;
+      var cs=getComputedStyle(h); if(cs.textAlign==='center') return;
+      var fs=parseFloat(cs.fontSize);
+      c.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
+      var m=c.measureText(t.charAt(0)); var ink=-m.actualBoundingBoxLeft;
+      if(!isFinite(ink)||ink<=0||ink>0.12*fs) return;
+      var shift=Math.max(0,ink-1);
+      if(shift>0) h.style.marginLeft=(-shift).toFixed(2)+'px';
+    });
+  }
+  fix();
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fix);
+  var rt; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fix,120);});
 })();
 </script>
 </body>
