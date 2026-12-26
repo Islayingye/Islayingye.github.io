@@ -1221,7 +1221,7 @@ new IntersectionObserver(function(es){es.forEach(function(e){inView=e.isIntersec
       c.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
       var m=c.measureText(t.charAt(0)); var ink=-m.actualBoundingBoxLeft;
       if(!isFinite(ink)||ink<=0||ink>0.12*fs) return;
-      var shift=Math.max(0,ink-1);
+      var shift=Math.max(0,ink-0.25);
       if(shift>0) h.style.marginLeft=(-shift).toFixed(2)+'px';
     });
   }
