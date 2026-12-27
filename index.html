@@ -912,13 +912,11 @@ const BUB = {
 };
 /* who meets first: swap to [['ev','bn'],['lc']] to bring Life events in first */
 const JOIN = [['bn', 'lc'], ['ev']];
-const PERS = 'Personality';
 const CAPTION = 'Next I study life events, then how the three work together.';
 
 const byText = t => words.find(w => w.textContent.trim() === t);
 const keyEls = {}; for (const k in BUB) keyEls[k] = byText(BUB[k].word);
-const persEl = byText(PERS);
-const pale = words.filter(w => !Object.values(keyEls).includes(w) && w !== persEl);
+const pale = words.filter(w => !Object.values(keyEls).includes(w));   /* 27 Dec: Personality fades with the other words (her ask) */
 /* 25 Dec: early cue. The three key words float (.ck, one after the other), the rest go quieter (.cq), while .cue is on the cloud */
 Object.keys(keyEls).forEach((k, i) => { keyEls[k].classList.add('ck'); keyEls[k].style.animationDelay = (i * 0.25).toFixed(2) + 's,' + (i * 0.25 + 0.7).toFixed(2) + 's'; });   // rise, then float: each word 0.25 s after the one before
 words.forEach(w => { if (!w.classList.contains('ck')) w.classList.add('cq'); });
@@ -950,8 +948,7 @@ function layout(W) {
   while (nameFs > 10 && Object.values(BUB).some(b => meas(b.name, nameFs, 600).w > inner)) nameFs -= 0.5;
   let showSub = true;
   for (const k in BUB) if (meas(BUB[k].sub, subFs, 400).w > 1.3 * R) showSub = false;
-  const paleFs = wide ? 15 : 13, persFs = wide ? 17 : 14, tagFs = wide ? 13 : 12;
-  const persW = meas(PERS, persFs, WT(persEl)).w, persH = persFs * 1.25;
+  const paleFs = wide ? 15 : 13, tagFs = wide ? 13 : 12;
   const capFs = wide ? 14 : 13, capW = Math.min(W - 8, wide ? 460 : 330);
   const capH = meas(CAPTION, capFs, 400, capW, 1.45).h;
   const tagH = tagFs * 1.4, nextW = meas('Next', tagFs, 600).w, phdW = meas('Now', tagFs, 600).w;
@@ -961,14 +958,13 @@ function layout(W) {
   const evC = { x: 0, y: bnC.y + hgt };
   const C = { bn: bnC, lc: lcC, ev: evC };
   const cent = { x: 0, y: (bnC.y + lcC.y + evC.y) / 3 };
-  /* Personality and Next hang off the lower sides of the Life events circle */
+  /* Next hangs off the lower left side of the Life events circle */
   const ox = 0.766 * (R + 14), oy = 0.643 * (R + 14);
-  const persPos = { x: ox, y: evC.y + oy };
   const nextPos = { x: -ox - nextW, y: evC.y + oy };
   const phdPos = { x: 0, y: 0 };
-  const capY = Math.max(evC.y + R + 16, evC.y + oy + persH + 10);
+  const capY = evC.y + R + 16;
   const figH = capY + capH;
-  const figL = Math.min(-d / 2 - R, nextPos.x), figR = Math.max(d / 2 + R, persPos.x + persW);
+  const figL = Math.min(-d / 2 - R, nextPos.x), figR = d / 2 + R;
 
   /* apart stage, in local coordinates (from the centroid outwards) */
   const apart = {};
@@ -981,16 +977,15 @@ function layout(W) {
   const shift = { bn: { x: -sx, y: -0.06 * R }, lc: { x: sx, y: -0.06 * R }, ev: { x: 0, y: 0.14 * R } };
 
   /* the other words fade out where they stand, so only the three circles are left (her ask, 24 Dec) */
-  const out = { R, d, wide, nameFs, subFs, paleFs, persFs, tagFs, capFs, showSub, capW, apart, shift, pale: [] };
+  const out = { R, d, wide, nameFs, subFs, paleFs, tagFs, capFs, showSub, capW, apart, shift, pale: [] };
   const cx = W / 2 - (figL + figR) / 2, figTop = 10, H = figH + 24;
   const g = p => ({ x: cx + p.x, y: figTop + p.y });
   out.H = H; out.cx = cx; out.C = {};
   for (const k in C) out.C[k] = g(C[k]);
   out.cent = g(cent);
-  out.pers = g(persPos); out.next = g(nextPos);
+  out.next = g(nextPos);
   out.phd = { x: cx + phdPos.x, y: figTop + phdPos.y };
   out.cap = { x: (W - capW) / 2, y: figTop + capY };
-  if (out.pers.x + persW > W - 2) out.pers.x = W - 2 - persW;
   if (out.next.x < 2) out.next.x = 2;
   return out;
 }
@@ -1082,7 +1077,6 @@ function build(F) {
 const at = (ms, fn) => timers.push(setTimeout(fn, ms));
 function setPale(F) {
   pale.forEach(w => { w.style.opacity = '0'; });
-  const s = persEl.style; s.left = F.pers.x + 'px'; s.top = F.pers.y + 'px'; s.setProperty('font-size', F.persFs + 'px', 'important'); s.opacity = '.8';
 }
 function bubT(k, mode) {                 // transform for a circle at a given stage
   const a = fin.apart[k]; if (mode === 'apart') return `translate(${a.x}px,${a.y}px) scale(${a.s})`; return 'none';
